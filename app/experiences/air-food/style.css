@@ -1,0 +1,16 @@
+.scene-screen[data-scene="air-food"] .scene-footer { position: static; pointer-events: auto; flex-shrink: 0; }
+.tubes-lab { box-sizing: border-box; height: 100%; min-height: 0; padding: 0 8px 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #315f64; }
+.tubes-prompt { margin: 0 0 4px; text-align: center; font-size: clamp(18px,2.3vw,25px); font-weight: 600; min-height: 1.3em; }
+.tubes-picture { display: block; width: min(100%,680px); height: auto; min-height: 140px; flex: 0 1 auto; max-height: min(51vh,470px); }
+.tubes-controls { display: flex; justify-content: center; gap: clamp(20px,5vw,50px); margin-top: 8px; flex-shrink: 0; }
+.tubes-controls button { position: relative; display: flex; align-items: center; justify-content: center; gap: 10px; min-width: 140px; min-height: 78px; padding: 8px 20px; border: 0; border-radius: 23px; background: #287a76; color: #fffdf4; box-shadow: 0 5px 0 #205b59; font: 600 22px system-ui,sans-serif; cursor: pointer; touch-action: manipulation; }
+.tubes-controls svg { width: 45px; height: 45px; flex-shrink: 0; }
+.tubes-controls b { position: absolute; right: -7px; top: -10px; display: none; border-radius: 50%; width: 29px; height: 29px; background: #fff5d8; color: #287a76; border: 2px solid #83b3a1; font-size: 21px; }
+.tubes-controls [data-found="true"] b { display: block; }
+.tubes-controls button:disabled { cursor: default; opacity: .62; }
+.tubes-controls button[aria-pressed="true"] { outline: 3px solid #d4b468; outline-offset: 4px; }
+.tubes-controls button:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 2px 0 #205b59; }
+.tubes-controls button:focus-visible { outline: 4px solid #b57d3d; outline-offset: 5px; }
+@media (max-width: 480px) { .tubes-controls { gap: 22px; } .tubes-controls button { min-width: 125px; padding: 8px 12px; } .tubes-prompt { font-size: 18px; } }
+@media (max-height: 650px) { .tubes-lab { padding-bottom: 6px; } .tubes-controls button { min-height: 68px; } .tubes-picture { min-height: 110px; } .tubes-prompt { font-size: 19px; } }
+@media (max-height: 450px) and (orientation: landscape) { .tubes-lab { display: grid; grid-template-columns: minmax(0,1fr) 175px; grid-template-rows: auto minmax(90px,1fr); gap: 0 8px; } .tubes-prompt { grid-column: 1 / 3; } .tubes-picture { height: 100%; width: 100%; min-height: 90px; max-height: none; } .tubes-controls { flex-direction: column; gap: 16px; margin: 0; } .tubes-controls button { min-width: 135px; min-height: 64px; padding: 4px 10px; font-size: 19px; } .tubes-controls svg { height: 37px; width: 37px; } }

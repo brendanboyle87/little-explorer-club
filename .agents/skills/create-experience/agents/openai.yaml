@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create an Experience"
+  short_description: "Turn a child's question into a playable answer"
+  default_prompt: "Use $create-experience to turn my son's question into a small narrated experience in Little Explorer Club."

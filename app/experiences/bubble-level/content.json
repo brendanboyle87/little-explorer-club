@@ -1,0 +1,86 @@
+{
+  "clips": [
+    "bubble-level-start",
+    "bubble-level-filled",
+    "bubble-level-sealed",
+    "bubble-level-ready",
+    "bubble-level-balanced",
+    "bubble-level-liquid",
+    "bubble-level-more",
+    "bubble-level-less",
+    "bubble-level-motion-start",
+    "bubble-level-motion-fallback"
+  ],
+  "narration": [
+    {
+      "id": "bubble-level-start",
+      "scene": "bubble-level",
+      "text": "Let’s make a bubble level! Makers shape a clear tube with a gently curved inside. Tap the drop to add liquid.",
+      "display": "Make a bubble level.",
+      "audio": "audio/bubble-level-start.wav"
+    },
+    {
+      "id": "bubble-level-filled",
+      "scene": "bubble-level",
+      "text": "The tube starts with air inside. A machine puts in a measured amount of liquid, and stops before the tube is full. The air left inside makes the bubble! Try the plus and minus drops, or tap the bottle to hear about the liquid.",
+      "display": "Stop filling. Leave room for air!",
+      "audio": "audio/bubble-level-filled.wav"
+    },
+    {
+      "id": "bubble-level-sealed",
+      "scene": "bubble-level",
+      "text": "The machine measures just enough liquid for a bubble that fits the marks. Then it seals the cap, trapping the air and liquid inside. Now tap the frame!",
+      "display": "Measure it. Seal the cap.",
+      "audio": "audio/bubble-level-sealed.wav"
+    },
+    {
+      "id": "bubble-level-ready",
+      "scene": "bubble-level",
+      "text": "They carefully line up the tube with its straight frame and check it on a level surface. Your tool is ready! Move the slider, or tap the phone to try tilting your device. The bubble floats to the high end.",
+      "display": "Slide, or try tilting your phone.",
+      "audio": "audio/bubble-level-ready.wav"
+    },
+    {
+      "id": "bubble-level-balanced",
+      "scene": "bubble-level",
+      "text": "You did it! The bubble is between the lines. The tool is level! The curved inside helps the bubble find the middle. Tilt it again and watch it float uphill.",
+      "display": "In the middle. It’s level!",
+      "audio": "audio/bubble-level-balanced.wav"
+    },
+    {
+      "id": "bubble-level-liquid",
+      "scene": "bubble-level",
+      "text": "It is not plain water! Makers use different mixtures, such as alcohol or a liquid called mineral spirits. They add a little dye so we can see it. The mixture helps the tool work in cold weather, too.",
+      "display": "Coloured liquid, chosen to flow in the cold.",
+      "audio": "audio/bubble-level-liquid.wav"
+    },
+    {
+      "id": "bubble-level-more",
+      "scene": "bubble-level",
+      "text": "More liquid goes in. Now there is less room for air, so the bubble gets smaller!",
+      "display": "More liquid → smaller air pocket.",
+      "audio": "audio/bubble-level-more.wav"
+    },
+    {
+      "id": "bubble-level-less",
+      "scene": "bubble-level",
+      "text": "Take a little liquid out. There is more room for air, so the bubble grows!",
+      "display": "Less liquid → bigger air pocket.",
+      "audio": "audio/bubble-level-less.wav"
+    },
+    {
+      "id": "bubble-level-motion-start",
+      "scene": "bubble-level",
+      "text": "Hold your phone like a little tray, with the screen facing up. Lift either end and watch the bubble! You can use the slider any time.",
+      "display": "Lift either end. Watch the bubble.",
+      "audio": "audio/bubble-level-motion-start.wav"
+    },
+    {
+      "id": "bubble-level-motion-fallback",
+      "scene": "bubble-level",
+      "text": "The slider is ready! Move it from side to side and watch the bubble float.",
+      "display": "Keep playing with the slider.",
+      "audio": "audio/bubble-level-motion-fallback.wav"
+    }
+  ]
+}

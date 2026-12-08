@@ -1,0 +1,10 @@
+{
+  "clips": ["hail-start", "hail-ice", "hail-grow", "hail-heavy", "hail-fall"],
+  "narration": [
+    {"id":"hail-start","scene":"hail","text":"Hail is lumps of ice that fall from a thunderstorm! Let's look inside our pretend storm cloud. Tap the up arrow to lift a water drop into the cold part.","display":"Hail is ice from a storm cloud.","audio":"audio/hail-start.wav"},
+    {"id":"hail-ice","scene":"hail","text":"Whoosh! Strong rising air lifts water high in the storm. Our little drop froze into ice! Rising air can hold the ice up. Tap the up arrow again to help it grow.","display":"Rising air holds up a little ice ball.","audio":"audio/hail-ice.wav"},
+    {"id":"hail-grow","scene":"hail","text":"More cold water drops bump into the ice and freeze onto it. Our ice ball grows! You can let this one fall, or tap the up arrow to grow a bigger one.","display":"Water drops freeze onto the ice. It grows!","audio":"audio/hail-grow.wav"},
+    {"id":"hail-heavy","scene":"hail","text":"Our ice ball got bigger and heavier! Now the rising air can't hold it up. Down it comes. That's hail! In a real hailstorm, we stay safely inside. Try making a smaller hailstone next!","display":"Too heavy for the rising air. Down comes hail!","audio":"audio/hail-heavy.wav"},
+    {"id":"hail-fall","scene":"hail","text":"Down comes our little ice ball. That's hail! Hail falls when the rising air can no longer hold it up. In a real hailstorm, we stay safely inside. Make another one and see how big it can grow!","display":"A little hailstone falls from the cloud!","audio":"audio/hail-fall.wav"}
+  ]
+}

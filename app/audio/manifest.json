@@ -1,0 +1,833 @@
+{
+  "schema": 1,
+  "clips": {
+    "welcome": {
+      "hash": "ac7b6452b4f015c693c652316bcd19423a37946c0f6687aa65dbe9dea157e883",
+      "audio": "audio/welcome.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 8.2
+    },
+    "massive-star": {
+      "hash": "1fa970f3d202ca162461c32f9aabdf5cf787ff14ab69d441a904ce1ff588b95a",
+      "audio": "audio/massive-star.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 9.15
+    },
+    "star-collapse": {
+      "hash": "7b74378fce3f8c1a88c90edd82b07f2a581d7bf7dae8f47d52c34af006b41b7b",
+      "audio": "audio/star-collapse.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 11.55
+    },
+    "black-hole-definition": {
+      "hash": "d1e99e559a70f056b3e02c8ce6eef914c5a193085fd9aaa3d2e4d4a5f3767ab5",
+      "audio": "audio/black-hole-definition.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 9.0
+    },
+    "event-horizon": {
+      "hash": "cdd8f6257aa32f1997a7f4794cbfdfdd7eff25101a7849a8d6b46b45ea4e9c2c",
+      "audio": "audio/event-horizon.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 10.425
+    },
+    "distant-orbits": {
+      "hash": "6022346c4e9a0f78e482246d113c458d4aec46ab34ad6478c01162abaa2f47fd",
+      "audio": "audio/distant-orbits.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 12.85
+    },
+    "flight-start": {
+      "hash": "ddeb9a3389ea3ab5be9e2a1a390348340b466ed305480272217203108604ee65",
+      "audio": "audio/flight-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 9.8
+    },
+    "flight-near": {
+      "hash": "fb54bb786db87c817dc51d9cb52520816f44bffa52367dbf6522d9ab68ba43dc",
+      "audio": "audio/flight-near.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 5.9
+    },
+    "flight-crossed": {
+      "hash": "06c95f6ac95609cc4268124d91459e00f0727e79535cc775272ce5ac499dd346",
+      "audio": "audio/flight-crossed.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 9.475
+    },
+    "journey-earth": {
+      "hash": "e416c2a0c008ff37580ea81cc2ecde06ec1c6b25e159c86aa2f51127a4797778",
+      "audio": "audio/journey-earth.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 11.2
+    },
+    "journey-solar": {
+      "hash": "325adbc1b9988f01834b8be50606c5a05ba89ae4b56e3d9dbbc48301ba76880e",
+      "audio": "audio/journey-solar.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 9.925
+    },
+    "journey-galaxy": {
+      "hash": "a74fb3ff76ea608b30c24f28948ad2e49f7dad3baf3a2eb759fa2cf9e03b6978",
+      "audio": "audio/journey-galaxy.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 10.025
+    },
+    "gaia-bh1": {
+      "hash": "92c951b710b1d10afdcaa8728254efd632d8b7e832e9c25c65109c16d41e6e20",
+      "audio": "audio/gaia-bh1.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 15.0
+    },
+    "inside-start": {
+      "hash": "6e06ba7e5f0481359688ed968713a44869c832d8d2e4e7e65a1d7edf1f471ae9",
+      "audio": "audio/inside-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 10.55
+    },
+    "inside-horizon": {
+      "hash": "1d6c855ce19d7fc1160d702e4b88179c1e64b396288b354fc87d10d80f577982",
+      "audio": "audio/inside-horizon.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 7.875
+    },
+    "inside-center": {
+      "hash": "0ebcf6cd879f15cf9e8125169c4da1ed25ceabbdccb57046d58a4bae8c608052",
+      "audio": "audio/inside-center.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 7.425
+    },
+    "inside-question": {
+      "hash": "9d9765cdad7a1dce745735a33df41854b344ef7b1403afd009131965d145affc",
+      "audio": "audio/inside-question.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 2.75
+    },
+    "inside-answer": {
+      "hash": "ceeaa110561fea8efea1347b77f2741af8bf9cd3bfd5e37e6c137b83ba27a165",
+      "audio": "audio/inside-answer.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 8.125
+    },
+    "blackholes-welcome": {
+      "hash": "526e556520cbac8c6c92ae7b0473763b1e492a5a1d8b5af59dc6fab4541a6656",
+      "audio": "audio/blackholes-welcome.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 8.25
+    },
+    "stars-welcome": {
+      "hash": "35e6dc23f6a06e80fe1f228800232adbf657b08e355d5af2500b4d81762a6c1f",
+      "audio": "audio/stars-welcome.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 8.825
+    },
+    "galaxies-welcome": {
+      "hash": "f73ef2a652f0a4a422e93090ba4a2965bae83c390833a4be717beb36191f5c9f",
+      "audio": "audio/galaxies-welcome.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 7.8
+    },
+    "birth-start": {
+      "hash": "4ac1c0e11c5c9aefc4d19cfa4d2b9fedbc90af82f93da6a54d01d446e0e5bfc1",
+      "audio": "audio/birth-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 10.225
+    },
+    "birth-gather": {
+      "hash": "0794e9a4909d126fe1befe0d0b5ec8890333b929017e93f2b3154b9140f916f9",
+      "audio": "audio/birth-gather.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 4.975
+    },
+    "birth-ready": {
+      "hash": "52c2f9866b0c24becb97d3498a3a157cf866dbe28333c5b8485a7ba11665261c",
+      "audio": "audio/birth-ready.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 6.725
+    },
+    "birth-heat": {
+      "hash": "0a96a03192c268a921f2f103c60c0cbec1d6e0334cdaf75e17e6ef6191527d51",
+      "audio": "audio/birth-heat.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 5.625
+    },
+    "birth-fusion": {
+      "hash": "4073af46fc49e7747534501335ab598902c248c8c9d86241e5034a9de2e91f06",
+      "audio": "audio/birth-fusion.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 10.1
+    },
+    "colors-start": {
+      "hash": "9b1bb58fa052a1693daa1b18a0833ac7e8a8267a940ad25986a0442db3f7e8f6",
+      "audio": "audio/colors-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 9.925
+    },
+    "colors-red": {
+      "hash": "748b3062b79e7d655e46bede53b2a3416f86823069a4db36c5bd7b5dc28967f7",
+      "audio": "audio/colors-red.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 8.0
+    },
+    "colors-white": {
+      "hash": "b217d840302d77ee05d490f1982a55f9c0d4008b5dd6e2878c7dcffe77cbb7f0",
+      "audio": "audio/colors-white.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 7.675
+    },
+    "colors-blue": {
+      "hash": "cb3619818d1dd9d86173280bcf36a0454fe678c48b085472369123e7994e4f44",
+      "audio": "audio/colors-blue.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 7.25
+    },
+    "colors-challenge": {
+      "hash": "d70f39836285f4b8fc39151136cb1b93d4e2cbb0303084660715ccf40d397f0f",
+      "audio": "audio/colors-challenge.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 4.85
+    },
+    "colors-found": {
+      "hash": "93d9ec9b6a94be6dc1e4f65c6ecd5ea699101bd3197a02d914c4b751a643db5c",
+      "audio": "audio/colors-found.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 6.6
+    },
+    "colors-try": {
+      "hash": "6ebf2f3d797666906fbfb89afcc2542e952087e369ae7030a4e05d5c834ee053",
+      "audio": "audio/colors-try.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 5.075
+    },
+    "grow-start": {
+      "hash": "5cbc6417299e70722f6675e401d94e2e22a391927f6760b38292eb135ccc9d8f",
+      "audio": "audio/grow-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 11.95
+    },
+    "grow-gather": {
+      "hash": "6f88a9507f27888a7672d4b1e2b48a33dbbac4090c671e1715ba9918e4a97d24",
+      "audio": "audio/grow-gather.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 5.2
+    },
+    "grow-stars": {
+      "hash": "483eb9cf4acae397adfb0d525090d6cabf9d72c9e82ede32c8f5e2d6875ed190",
+      "audio": "audio/grow-stars.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 6.525
+    },
+    "grow-grown": {
+      "hash": "e581541a01281649f8e88c8a12c00e5bd456c70be31ed898b3b039d9aa3312e7",
+      "audio": "audio/grow-grown.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 10.825
+    },
+    "grow-join": {
+      "hash": "0d1ff281fd24beb4c466f1baf824550a5570999ee941e09ab939d44473e2f283",
+      "audio": "audio/grow-join.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 8.825
+    },
+    "dance-start": {
+      "hash": "3203394a3e373cd66877c380fe8da26706ea0f525fd718d1e63e2be59d5a0ab5",
+      "audio": "audio/dance-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 10.075
+    },
+    "dance-direct": {
+      "hash": "9e832fe381e55971afb3424d3379278489f660690f5b8704fd9b128341c86edb",
+      "audio": "audio/dance-direct.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 8.575
+    },
+    "dance-graze": {
+      "hash": "91c3bae2f7dd8c1e5ae9f32f5e819b595b0a3a90c960aae76403462334aa6edd",
+      "audio": "audio/dance-graze.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 7.575
+    },
+    "dance-miss": {
+      "hash": "1b6d7039e916979d1d3f9662610ecb6510e73231f5dd8373772da975844cef17",
+      "audio": "audio/dance-miss.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 6.775
+    },
+    "dance-pass": {
+      "hash": "29082ed150531b5f6dc2f7b9625d43e3f9026d823411c6653e9377f6a48a2eb6",
+      "audio": "audio/dance-pass.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 6.525
+    },
+    "dance-gas": {
+      "hash": "3977a4eab609e91d9b1e2c93fc7f21a58ee589c9dde0b97c5eb2c294a12a4dd4",
+      "audio": "audio/dance-gas.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 9.15
+    },
+    "dance-tails": {
+      "hash": "748f504e84f2660eef55ec44bc6f5f70b9343b87047eb248a6504c33cc8c4c3e",
+      "audio": "audio/dance-tails.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 8.35
+    },
+    "dance-merged": {
+      "hash": "e7a167b864ab253c86723470ff921b5aea814ed2eb45ba4407cda6bec2692c4a",
+      "audio": "audio/dance-merged.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 9.85
+    },
+    "dance-flyby": {
+      "hash": "ee28f63eaa5c8ff362a7a7f766a3b794d7dacb3f2d8aaadd5835cfa170cc7b9c",
+      "audio": "audio/dance-flyby.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 9.35
+    },
+    "nursery-start": {
+      "hash": "cd68efad33de9afb2ae2ba860b9dc7c157e6fcd421203687fa6417446546bdc9",
+      "audio": "audio/nursery-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 10.55
+    },
+    "nursery-zoom": {
+      "hash": "139eef21d6e6969f26d0e6675fcb6ab77616b30a21a85c6c2baf8369bdc7f6bc",
+      "audio": "audio/nursery-zoom.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 12.5
+    },
+    "nursery-found": {
+      "hash": "0b832a1efda721976b4a20fa1c4710e262e8304256e9e5760dd1a4f8855347c7",
+      "audio": "audio/nursery-found.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 2.925
+    },
+    "nursery-complete": {
+      "hash": "34a465ab2157f1c6d8aba41d3024f1cdbed7645d9dc051c00de7f113d6e11e0f",
+      "audio": "audio/nursery-complete.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 6.3
+    },
+    "nursery-found-two": {
+      "hash": "31db367e4904ff518040dc1ab7ac3fcfac6ac1343650710e2d1ec043844dedfa",
+      "audio": "audio/nursery-found-two.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 3.45
+    },
+    "nursery-found-three": {
+      "hash": "b36e242f068099bfe080fb92c26ceed26cb9a6da4205b416984f6af57cd17ea3",
+      "audio": "audio/nursery-found-three.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 3.275
+    },
+    "bubble-level-start": {
+      "hash": "033d8692742c249714b318dcf73af346e2510ea3ae1cb1711d810843d9757bf7",
+      "audio": "audio/bubble-level-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 7.575
+    },
+    "bubble-level-filled": {
+      "hash": "167e87c9b54c4f284468db31432dbd348dc17c58f73fc5543f13d2c390b9ff5c",
+      "audio": "audio/bubble-level-filled.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 15.35
+    },
+    "bubble-level-sealed": {
+      "hash": "a09e34ac1d06e9b995a15dca3d2c9e68b5dc6b6edfd64c1c003bb6601a44994b",
+      "audio": "audio/bubble-level-sealed.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 10.0
+    },
+    "bubble-level-ready": {
+      "hash": "70257ccca68266a4c475bead1417e0027507eaa293e1de84e915d8ec8403f894",
+      "audio": "audio/bubble-level-ready.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 13.15
+    },
+    "bubble-level-balanced": {
+      "hash": "4d3ab5de45496a2feb307b5396160868a1620e8a9d74f9ad63fdfd68474eb1fb",
+      "audio": "audio/bubble-level-balanced.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 10.1
+    },
+    "bubble-level-liquid": {
+      "hash": "cbb708f8d757420964cb332800b5c9851993f3d50d18056be990f0e35b7bca04",
+      "audio": "audio/bubble-level-liquid.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 13.625
+    },
+    "bubble-level-more": {
+      "hash": "a7b8f2f073e201f62999e141924778ce4eb1b723ac35163c5ca4b4f7b97f3c97",
+      "audio": "audio/bubble-level-more.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 5.375
+    },
+    "bubble-level-less": {
+      "hash": "49180377731a523519ffae0d3624f9c8453d0121db4b19356fe3ef2bb00363ea",
+      "audio": "audio/bubble-level-less.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 4.775
+    },
+    "bubble-level-motion-start": {
+      "hash": "cac8212fcceb77ab6f3656c82e06534037293b0b23af9245a5bc8be6903c665c",
+      "audio": "audio/bubble-level-motion-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 8.5
+    },
+    "bubble-level-motion-fallback": {
+      "hash": "b05d7f80270d3209e109b6b8eb7dd56fd1b130f7a310fac7622c6d3438b89725",
+      "audio": "audio/bubble-level-motion-fallback.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 5.25
+    },
+    "fog-mist-start": {
+      "hash": "f8bb6844af71024760292eca10578712226ee607b84d4cd94fe5fd33f8ca0e5f",
+      "audio": "audio/fog-mist-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 11.475
+    },
+    "fog-mist-mist": {
+      "hash": "40ab406aa49652972b14329b8fc5c52bb7f8e9e892416a0dd87fd76e5f80992c",
+      "audio": "audio/fog-mist-mist.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 11.825
+    },
+    "fog-mist-fog": {
+      "hash": "9dc504d416be24d52b33a16e253b9bb2d866e214140c6df9c9ecd68acc7572a4",
+      "audio": "audio/fog-mist-fog.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 11.4
+    },
+    "fog-mist-warming": {
+      "hash": "637e1904b8549e3c45cf0fdc141fb9c43f29a9c6fc09d2c968baa3f2feca3141",
+      "audio": "audio/fog-mist-warming.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 8.75
+    },
+    "fog-mist-clear": {
+      "hash": "ef989a200f2f7225ed28577911b84fa3f915223bd145ba455665c66bd4c427f5",
+      "audio": "audio/fog-mist-clear.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 10.75
+    },
+    "hazardous-waste-start": {
+      "hash": "1c20bb09a7a168f84264b0550b20f508cf9fb3bf3d1cd2010ef780ccdf16b108",
+      "audio": "audio/hazardous-waste-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 14.6
+    },
+    "hazardous-waste-check": {
+      "hash": "cd780af589aa18326c5e65ff9fc185630904d03cef257179f16fbfc95b942643",
+      "audio": "audio/hazardous-waste-check.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 12.0
+    },
+    "hazardous-waste-sort": {
+      "hash": "c00699c41bcba55e5afbe45daf784a8d540f8c1b5aa9f48b6e0dfb56b803d2fe",
+      "audio": "audio/hazardous-waste-sort.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 14.325
+    },
+    "hazardous-waste-oil": {
+      "hash": "9e1a98ccabf7f6631139e73cc0daa5283615fd42041f02fd2057a675cc9e7ff1",
+      "audio": "audio/hazardous-waste-oil.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 17.0
+    },
+    "hazardous-waste-garden": {
+      "hash": "9d7cc54e2fd45794ee12264fdb2fced7b7ec9c880c5c1a0581065fdc8881bad6",
+      "audio": "audio/hazardous-waste-garden.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 17.825
+    },
+    "hail-start": {
+      "hash": "3bc6de34477605ecde30981cdf23e4de191bae07ad5d98e297e795f0dc0f673d",
+      "audio": "audio/hail-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 10.75
+    },
+    "hail-ice": {
+      "hash": "4999c0ceb3b0a36a64bb8470d11692982e16ea024ae4be2c8d94efca50d1410c",
+      "audio": "audio/hail-ice.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 11.0
+    },
+    "hail-grow": {
+      "hash": "17ac90e812d9d668ba122956f2d25b4eca00a5f4600faa736fc82aa981a406c4",
+      "audio": "audio/hail-grow.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 10.15
+    },
+    "hail-heavy": {
+      "hash": "dc37854690832a4d5ea40395103293156db7185592f4214eeea5d934b6b9f0b1",
+      "audio": "audio/hail-heavy.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 12.975
+    },
+    "hail-fall": {
+      "hash": "8c80cc4d6f1f37292b7247a4b9058f28e011dba8ac95efbaed23359538eacd92",
+      "audio": "audio/hail-fall.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 12.925
+    },
+    "before-dinosaurs-start": {
+      "hash": "98d1df94933d4b04fb1094755f2913c39040d44d782e1968373bcfdf2ffe05f5",
+      "audio": "audio/before-dinosaurs-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 14.775
+    },
+    "before-dinosaurs-sail": {
+      "hash": "c871633581e779b69f9066c0ae9713fbbeb7abde6531208119d7aea5b7708452",
+      "audio": "audio/before-dinosaurs-sail.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 14.025
+    },
+    "before-dinosaurs-forest": {
+      "hash": "74c99048427441a3eca33a6a6597a77614d506f77de934ef74ec79f4ee40da3f",
+      "audio": "audio/before-dinosaurs-forest.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 13.9
+    },
+    "before-dinosaurs-sea": {
+      "hash": "3b119630966198549588ea9f43b9d5ee634a4b50cad3f7d27cf5ffc13efab083",
+      "audio": "audio/before-dinosaurs-sea.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 11.85
+    },
+    "before-dinosaurs-microbes": {
+      "hash": "6e82bfe15806466d92febc98b61539e55211e8eb57dd59043c9f523ccb9e3a72",
+      "audio": "audio/before-dinosaurs-microbes.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 14.675
+    },
+    "air-food-start": {
+      "hash": "0e2d7b5abd4262f23ad1460806484315ab7d7c63e26a315ef3adf6162c85f606",
+      "audio": "audio/air-food-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 16.975
+    },
+    "air-food-air": {
+      "hash": "c52596b04d1321274aaf9e1f5de458bae4d6b6a685e931fd73f3952d66a29a44",
+      "audio": "audio/air-food-air.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 16.15
+    },
+    "air-food-food": {
+      "hash": "0ec72982a2cc81996524e553bbf23ba8b9edf9f9d46c8c883e6f87eca6fea288",
+      "audio": "audio/air-food-food.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 16.675
+    },
+    "nose-mucus-start": {
+      "hash": "87fd621546b783260f9eaed47b31d7e684808d275248eab2d61ebca4a77266c8",
+      "audio": "audio/nose-mucus-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 19.675
+    },
+    "nose-mucus-trap": {
+      "hash": "2fc7e8c0c1aee12ed010806c819f0aa2d01d4c826be63657e14a1cf94d3d50ef",
+      "audio": "audio/nose-mucus-trap.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 16.75
+    },
+    "nose-mucus-sweep": {
+      "hash": "6b0e3309ced52f5fd31b818e4d81e39a8d13308a518b5555b0c5a655f297c42b",
+      "audio": "audio/nose-mucus-sweep.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 16.225
+    },
+    "power-line-transformer-start": {
+      "hash": "4c20e38b02edbab9cf0bffd8b3d7b41c4658bff494ac67f8662eb85e4c9674bb",
+      "audio": "audio/power-line-transformer-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 10.7
+    },
+    "power-line-transformer-inside": {
+      "hash": "e43d2c2faa8edd4e429095a518cfcbc716c94c4132d1d1b27935f501295cce84",
+      "audio": "audio/power-line-transformer-inside.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 17.425
+    },
+    "power-line-transformer-home": {
+      "hash": "65e7066e0949cc711e9a2c9e24247bc3f87b563a4657498f7eaf2888ba66b52b",
+      "audio": "audio/power-line-transformer-home.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 12.25
+    }
+  }
+}

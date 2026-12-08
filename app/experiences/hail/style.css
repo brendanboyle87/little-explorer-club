@@ -1,0 +1,19 @@
+.scene-screen[data-scene="hail"] .scene-footer { position: static; pointer-events: auto; flex-shrink: 0; }
+.hail-lab { box-sizing: border-box; height: 100%; min-height: 0; padding: 5px 12px 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #315f64; }
+.hail-prompt { margin: 0 0 5px; text-align: center; font-size: clamp(18px,2.3vw,26px); font-weight: 600; }
+.hail-picture { display: block; width: min(100%,850px); height: auto; min-height: 150px; flex: 0 1 auto; max-height: min(50vh,470px); }
+.hail-controls { display: flex; align-items: center; gap: clamp(9px,2vw,25px); margin-top: 6px; flex-shrink: 0; }
+.hail-controls button { display: flex; align-items: center; gap: 8px; min-width: 120px; min-height: 80px; padding: 9px 16px; background: #287a76; color: #fffdf4; border: 0; border-radius: 23px; box-shadow: 0 5px 0 #205b59; font: 600 18px system-ui,sans-serif; cursor: pointer; touch-action: manipulation; }
+.hail-controls button svg { width: 38px; height: 44px; flex-shrink: 0; }
+.hail-controls button:disabled { color: #6a807a; background: #dce6d9; box-shadow: 0 5px 0 #c0cebd; cursor: default; }
+.hail-controls button:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 2px 0 #205b59; }
+.hail-controls button:focus-visible { outline: 4px solid #d69b52; outline-offset: 4px; }
+.hail-discoveries { display: flex; align-items: center; gap: 8px; }
+.hail-discoveries i { position: relative; display: grid; place-items: center; width: 30px; height: 44px; }
+.hail-discoveries b { width: 15px; height: 15px; border: 2px solid #8facba; background: #f6fcff; border-radius: 50%; }
+.hail-discoveries .hail-big b { width: 26px; height: 26px; }
+.hail-discoveries em { position: absolute; right: -5px; bottom: -2px; font: 800 19px system-ui,sans-serif; color: #287a76; visibility: hidden; }
+.hail-discoveries [data-found="true"] em { visibility: visible; }
+@media (max-width: 480px) { .hail-controls { gap: 9px; } .hail-controls button { flex-direction: column; gap: 0; min-width: 112px; min-height: 84px; padding: 5px 10px; font-size: 16px; } .hail-discoveries { flex-direction: column; gap: 0; } .hail-discoveries i { height: 35px; } }
+@media (max-height: 650px) { .hail-lab { padding: 0 5px 7px; } .hail-picture { min-height: 120px; } .hail-prompt { font-size: 19px; margin-bottom: 0; } .hail-controls button { min-height: 68px; } }
+@media (max-height: 450px) and (orientation: landscape) { .hail-lab { display: grid; grid-template-columns: minmax(0,1fr) 240px; grid-template-rows: auto minmax(100px,1fr); gap: 0 10px; } .hail-prompt { grid-column: 1 / 3; } .hail-picture { height: 100%; width: 100%; min-height: 100px; max-height: none; } .hail-controls { gap: 12px; flex-wrap: wrap; justify-content: center; margin: 0; } .hail-controls button { min-width: 104px; min-height: 66px; padding: 6px 8px; font-size: 15px; gap: 5px; } .hail-controls button svg { width: 30px; } .hail-discoveries { order: 3; } }

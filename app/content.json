@@ -1,0 +1,483 @@
+{
+  "version": 3,
+  "scenes": {
+    "formation": {
+      "title": "Meet a black hole",
+      "clips": [
+        "massive-star",
+        "star-collapse",
+        "black-hole-definition",
+        "event-horizon",
+        "distant-orbits"
+      ]
+    },
+    "flight": {
+      "title": "Little rocket, big adventure",
+      "clips": [
+        "flight-start",
+        "flight-near",
+        "flight-crossed"
+      ]
+    },
+    "distance": {
+      "title": "A very faraway neighbor",
+      "schematic": true,
+      "clips": [
+        "journey-earth",
+        "journey-solar",
+        "journey-galaxy",
+        "gaia-bh1"
+      ]
+    },
+    "inside": {
+      "title": "Into the great unknown",
+      "clips": [
+        "inside-start",
+        "inside-horizon",
+        "inside-center",
+        "inside-question",
+        "inside-answer"
+      ]
+    },
+    "starbirth": {
+      "title": "Make a baby star",
+      "interactive": true,
+      "schematic": true,
+      "clips": [
+        "birth-start",
+        "birth-gather",
+        "birth-ready",
+        "birth-heat",
+        "birth-fusion"
+      ]
+    },
+    "starcolors": {
+      "title": "The colors of stars",
+      "interactive": true,
+      "schematic": true,
+      "clips": [
+        "colors-start",
+        "colors-red",
+        "colors-white",
+        "colors-blue",
+        "colors-challenge",
+        "colors-found",
+        "colors-try"
+      ]
+    },
+    "galaxybirth": {
+      "title": "Grow a galaxy",
+      "interactive": true,
+      "schematic": true,
+      "clips": [
+        "grow-start",
+        "grow-gather",
+        "grow-stars",
+        "grow-grown",
+        "grow-join"
+      ]
+    },
+    "collision": {
+      "title": "Make galaxies dance",
+      "interactive": true,
+      "schematic": true,
+      "clips": [
+        "dance-start",
+        "dance-direct",
+        "dance-graze",
+        "dance-miss",
+        "dance-pass",
+        "dance-gas",
+        "dance-tails",
+        "dance-merged",
+        "dance-flyby"
+      ]
+    },
+    "nursery": {
+      "title": "A Magellanic star nursery",
+      "interactive": true,
+      "schematic": true,
+      "clips": [
+        "nursery-start",
+        "nursery-zoom",
+        "nursery-found",
+        "nursery-found-two",
+        "nursery-found-three",
+        "nursery-complete"
+      ]
+    }
+  },
+  "narration": [
+    {
+      "id": "welcome",
+      "scene": "home",
+      "text": "Hello, little explorer! Every big question can start a little adventure. Tap a picture to play, wonder, and discover.",
+      "display": "Play. Wonder. Discover.",
+      "audio": "audio/welcome.wav"
+    },
+    {
+      "id": "massive-star",
+      "scene": "formation",
+      "text": "Our story starts with a huge, bright star. Some stars are much, much bigger than our Sun. Let's see what can happen to one of those stars.",
+      "display": "A very big star",
+      "audio": "audio/massive-star.wav"
+    },
+    {
+      "id": "star-collapse",
+      "scene": "formation",
+      "text": "When a very massive star runs out of fuel, its center can fall inward. All that stuff gets squeezed into a much smaller space. Not every star becomes a black hole.",
+      "display": "Squeezing smaller…",
+      "audio": "audio/star-collapse.wav"
+    },
+    {
+      "id": "black-hole-definition",
+      "scene": "formation",
+      "text": "A black hole is a place where a huge amount of stuff is squeezed into a very small space. That makes its gravity incredibly strong.",
+      "display": "A black hole is born",
+      "audio": "audio/black-hole-definition.wav"
+    },
+    {
+      "id": "event-horizon",
+      "scene": "formation",
+      "text": "Gravity can bend the path of light. This dotted circle shows the event horizon. It's a boundary. If something crosses it, even light cannot escape.",
+      "display": "The point of no return",
+      "audio": "audio/event-horizon.wav"
+    },
+    {
+      "id": "distant-orbits",
+      "scene": "formation",
+      "text": "Black holes do not fly around sucking up everything in space. Look! Faraway objects can keep going around in their orbits. Gravity works from a distance, just like it does around other stars.",
+      "display": "Faraway friends keep orbiting",
+      "audio": "audio/distant-orbits.wav"
+    },
+    {
+      "id": "flight-start",
+      "scene": "flight",
+      "text": "Ready, space explorer? Put your finger on the rocket and move it around. The dotted circle shows the event horizon. Start your adventure outside it!",
+      "display": "Drag your rocket",
+      "audio": "audio/flight-start.wav"
+    },
+    {
+      "id": "flight-near",
+      "scene": "flight",
+      "text": "We're still outside the event horizon. The closer we get, the harder it is to escape.",
+      "display": "Getting closer…",
+      "audio": "audio/flight-near.wav"
+    },
+    {
+      "id": "flight-crossed",
+      "scene": "flight",
+      "text": "We crossed the event horizon! That's the point where nothing can come back out, not even light. Tap the big round arrow to start a new pretend trip.",
+      "display": "We crossed the horizon!",
+      "audio": "audio/flight-crossed.wav"
+    },
+    {
+      "id": "journey-earth",
+      "scene": "distance",
+      "text": "Here is our home. Earth! Let's take a pretend journey to find our closest black hole neighbor. These pictures are a little map. They don't show the real sizes or distances.",
+      "display": "Hello, Earth",
+      "audio": "audio/journey-earth.wav"
+    },
+    {
+      "id": "journey-solar",
+      "scene": "distance",
+      "text": "First, we zoom out to our solar system. The Sun and its planets are our space neighborhood. The black hole is much farther away than any of these planets.",
+      "display": "Our solar system",
+      "audio": "audio/journey-solar.wav"
+    },
+    {
+      "id": "journey-galaxy",
+      "scene": "distance",
+      "text": "Now we zoom out to part of our galaxy, the Milky Way. It has lots and lots of stars. Our little journey line is a map, not a real rocket route.",
+      "display": "Our corner of the Milky Way",
+      "audio": "audio/journey-galaxy.wav"
+    },
+    {
+      "id": "gaia-bh1",
+      "scene": "distance",
+      "text": "The closest black hole scientists have found is called Gaia B H One. It is very, very far away. Light would take about one thousand five hundred and sixty years to travel from there to us. That means it cannot hurt Earth.",
+      "display": "Gaia BH1 · Earth is safe",
+      "audio": "audio/gaia-bh1.wav"
+    },
+    {
+      "id": "inside-start",
+      "scene": "inside",
+      "text": "Let's take an imaginary peek inside a black hole. Tap the arrow to travel closer. These pictures are pretend. Nobody has sent us a picture from inside.",
+      "display": "An imaginary journey",
+      "audio": "audio/inside-start.wav"
+    },
+    {
+      "id": "inside-horizon",
+      "scene": "inside",
+      "text": "Once we cross the event horizon, we cannot send a message back outside. Even a beam of light cannot get back out.",
+      "display": "No messages can come back",
+      "audio": "audio/inside-horizon.wav"
+    },
+    {
+      "id": "inside-center",
+      "scene": "inside",
+      "text": "Our best theories say everything keeps going toward the center. This is where our pictures turn into imagination.",
+      "display": "Following a mystery",
+      "audio": "audio/inside-center.wav"
+    },
+    {
+      "id": "inside-question",
+      "scene": "inside",
+      "text": "But what really happens at the very middle?",
+      "display": "What happens at the middle?",
+      "audio": "audio/inside-question.wav"
+    },
+    {
+      "id": "inside-answer",
+      "scene": "inside",
+      "text": "Scientists don't know yet. That's one of the mysteries they are still trying to solve. Maybe one day you'll help us learn something new!",
+      "display": "Scientists don't know yet",
+      "audio": "audio/inside-answer.wav"
+    },
+    {
+      "id": "blackholes-welcome",
+      "scene": "blackholes",
+      "text": "Welcome to Black Hole Explorer! Tap a black hole, a rocket, our Earth, or the mystery. There’s a whole universe to explore.",
+      "display": "Follow a wonderful mystery",
+      "audio": "audio/blackholes-welcome.wav"
+    },
+    {
+      "id": "stars-welcome",
+      "scene": "stars",
+      "text": "Welcome to Star Explorer! We can make a baby star, explore star colors, or find young stars hiding in a cloud. Pick a picture!",
+      "display": "Little clouds. Wonderful stars.",
+      "audio": "audio/stars-welcome.wav"
+    },
+    {
+      "id": "galaxies-welcome",
+      "scene": "galaxies",
+      "text": "Welcome to Galaxy Explorer! We can grow a galaxy or make galaxies dance. Pick a picture and let’s explore!",
+      "display": "Huge families. Cosmic dances.",
+      "audio": "audio/galaxies-welcome.wav"
+    },
+    {
+      "id": "birth-start",
+      "scene": "starbirth",
+      "text": "Stars begin inside big clouds of gas and dust. Drag the four little gas clouds into the dotted circle. Watch gravity gather the ingredients!",
+      "display": "Bring the clouds together",
+      "audio": "audio/birth-start.wav"
+    },
+    {
+      "id": "birth-gather",
+      "scene": "starbirth",
+      "text": "Gravity pulls gas together. More and more gas joins our growing clump.",
+      "display": "Gravity gathers the gas",
+      "audio": "audio/birth-gather.wav"
+    },
+    {
+      "id": "birth-ready",
+      "scene": "starbirth",
+      "text": "Our gas is gathered! Tap the clock, or move the time wheel, to see what happens over a very long time.",
+      "display": "Turn the time wheel",
+      "audio": "audio/birth-ready.wav"
+    },
+    {
+      "id": "birth-heat",
+      "scene": "starbirth",
+      "text": "The gas is squeezing together and getting hotter. Our forming star is already glowing!",
+      "display": "A glowing, growing star",
+      "audio": "audio/birth-heat.wav"
+    },
+    {
+      "id": "birth-fusion",
+      "scene": "starbirth",
+      "text": "Deep inside, it becomes hot enough for tiny bits of hydrogen to join together. That’s called fusion. Fusion gives our star energy to keep shining!",
+      "display": "Fusion powers our star",
+      "audio": "audio/birth-fusion.wav"
+    },
+    {
+      "id": "colors-start",
+      "scene": "starcolors",
+      "text": "Stars have different colors because their outsides have different temperatures. Move the color wheel to compare a red star with a blue star. They’re all hot!",
+      "display": "Move the color wheel",
+      "audio": "audio/colors-start.wav"
+    },
+    {
+      "id": "colors-red",
+      "scene": "starcolors",
+      "text": "This reddish star is cooler than a blue star. But cooler doesn’t mean cold. Every star here is very, very hot!",
+      "display": "Red: hot",
+      "audio": "audio/colors-red.wav"
+    },
+    {
+      "id": "colors-white",
+      "scene": "starcolors",
+      "text": "This white star is hotter on the outside than our red star. A star’s color gives us a clue about its temperature.",
+      "display": "White: hotter",
+      "audio": "audio/colors-white.wav"
+    },
+    {
+      "id": "colors-blue",
+      "scene": "starcolors",
+      "text": "This blue-white star is the hottest one in our model. Blue stars are hotter on the outside than red stars!",
+      "display": "Blue-white: hottest here",
+      "audio": "audio/colors-blue.wav"
+    },
+    {
+      "id": "colors-challenge",
+      "scene": "starcolors",
+      "text": "Can you find the star that’s hotter on the outside? Tap one of the two stars!",
+      "display": "Find the hotter star",
+      "audio": "audio/colors-challenge.wav"
+    },
+    {
+      "id": "colors-found",
+      "scene": "starcolors",
+      "text": "You found it! The bluer star is hotter on the outside. Tap the two-star picture to try another pair.",
+      "display": "You found the hotter star!",
+      "audio": "audio/colors-found.wav"
+    },
+    {
+      "id": "colors-try",
+      "scene": "starcolors",
+      "text": "That star is hot too! Look for the star that’s bluer. Have another try.",
+      "display": "Look for the bluer star",
+      "audio": "audio/colors-try.wav"
+    },
+    {
+      "id": "grow-start",
+      "scene": "galaxybirth",
+      "text": "A galaxy is a huge family of stars, gas, and dust, held together by gravity. Drag the four gas clouds into this big gravity patch. Then turn the time wheel!",
+      "display": "Gather a galaxy’s ingredients",
+      "audio": "audio/grow-start.wav"
+    },
+    {
+      "id": "grow-gather",
+      "scene": "galaxybirth",
+      "text": "Gravity gathers the gas into clumps. Some of those clumps can become stars.",
+      "display": "Gravity gathers the ingredients",
+      "audio": "audio/grow-gather.wav"
+    },
+    {
+      "id": "grow-stars",
+      "scene": "galaxybirth",
+      "text": "Stars are forming! Over a very long time, many stars become part of our growing galaxy.",
+      "display": "A huge family of stars",
+      "audio": "audio/grow-stars.wav"
+    },
+    {
+      "id": "grow-grown",
+      "scene": "galaxybirth",
+      "text": "Look at our galaxy! Real galaxies come in lots of shapes. See that smaller galaxy? Drag it into our galaxy to explore another way galaxies can grow.",
+      "display": "Bring the little galaxy closer",
+      "audio": "audio/grow-grown.wav"
+    },
+    {
+      "id": "grow-join",
+      "scene": "galaxybirth",
+      "text": "Galaxies can grow when they join with other galaxies. We’re speeding through a very long time to show our two families becoming one.",
+      "display": "Two families joining together",
+      "audio": "audio/grow-join.wav"
+    },
+    {
+      "id": "dance-start",
+      "scene": "collision",
+      "text": "Let’s make galaxies dance! Drag the little galaxy to choose where it starts. Pick a path picture, then tap play. We’re speeding through millions of years!",
+      "display": "Choose a path. Tap play.",
+      "audio": "audio/dance-start.wav"
+    },
+    {
+      "id": "dance-direct",
+      "scene": "collision",
+      "text": "This path brings the galaxies right through each other. They won’t bump like two solid balls. Let’s watch their gravity change their shapes!",
+      "display": "A close encounter",
+      "audio": "audio/dance-direct.wav"
+    },
+    {
+      "id": "dance-graze",
+      "scene": "collision",
+      "text": "This path brings the galaxies past each other’s sides. Gravity can stretch out long tails of stars and gas!",
+      "display": "A sweeping encounter",
+      "audio": "audio/dance-graze.wav"
+    },
+    {
+      "id": "dance-miss",
+      "scene": "collision",
+      "text": "This time, the galaxies fly past each other and keep going. Their gravity can still change their shapes.",
+      "display": "A passing visit",
+      "audio": "audio/dance-miss.wav"
+    },
+    {
+      "id": "dance-pass",
+      "scene": "collision",
+      "text": "The galaxies are passing through! Their stars are so far apart that most stars don’t hit another star.",
+      "display": "Most stars pass without hitting",
+      "audio": "audio/dance-pass.wav"
+    },
+    {
+      "id": "dance-gas",
+      "scene": "collision",
+      "text": "Gas clouds can squeeze together during an encounter. In some places, that can help new stars form. Look for the bright little star groups!",
+      "display": "Squeezed gas can make new stars",
+      "audio": "audio/dance-gas.wav"
+    },
+    {
+      "id": "dance-tails",
+      "scene": "collision",
+      "text": "Gravity has stretched out tails! Pause the dance and move your telescope over a tail or a bright star group to take a closer look.",
+      "display": "Explore the tails and young stars",
+      "audio": "audio/dance-tails.wav"
+    },
+    {
+      "id": "dance-merged",
+      "scene": "collision",
+      "text": "After more passes and a very long time, these two galaxies have joined into one larger galaxy. Its shape has changed. Try a different path!",
+      "display": "One larger galaxy",
+      "audio": "audio/dance-merged.wav"
+    },
+    {
+      "id": "dance-flyby",
+      "scene": "collision",
+      "text": "Our passing galaxies are moving apart again. They’ve changed each other, but this encounter leaves two separate galaxies. Try another path!",
+      "display": "Two galaxies, changed by their visit",
+      "audio": "audio/dance-flyby.wav"
+    },
+    {
+      "id": "nursery-start",
+      "scene": "nursery",
+      "text": "This is our picture of the Small Magellanic Cloud. It’s a whole little galaxy near our Milky Way! Tap the glowing cloud to visit a place where stars are forming.",
+      "display": "Visit the glowing star nursery",
+      "audio": "audio/nursery-start.wav"
+    },
+    {
+      "id": "nursery-zoom",
+      "scene": "nursery",
+      "text": "Welcome to a star nursery called N G C three forty-six! Young stars are forming in its gas and dust. Drag our special telescope lens around to find four baby stars.",
+      "display": "Move the telescope. Find four stars.",
+      "audio": "audio/nursery-zoom.wav"
+    },
+    {
+      "id": "nursery-found",
+      "scene": "nursery",
+      "text": "One young star! Let’s find another.",
+      "display": "One young star found!",
+      "audio": "audio/nursery-found.wav"
+    },
+    {
+      "id": "nursery-found-two",
+      "scene": "nursery",
+      "text": "Two young stars! There are more hiding in the dust.",
+      "display": "Two young stars found!",
+      "audio": "audio/nursery-found-two.wav"
+    },
+    {
+      "id": "nursery-found-three",
+      "scene": "nursery",
+      "text": "Three young stars! Can you find the last one?",
+      "display": "Three young stars found!",
+      "audio": "audio/nursery-found-three.wav"
+    },
+    {
+      "id": "nursery-complete",
+      "scene": "nursery",
+      "text": "All four! Stars can be born together. Tap the baby-star picture to see how a star forms.",
+      "display": "All four young stars found!",
+      "audio": "audio/nursery-complete.wav"
+    }
+  ]
+}

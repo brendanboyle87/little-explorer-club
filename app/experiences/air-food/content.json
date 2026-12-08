@@ -1,0 +1,8 @@
+{
+  "clips": ["air-food-start", "air-food-air", "air-food-food"],
+  "narration": [
+    {"id":"air-food-start","scene":"air-food","text":"You have two tubes with different jobs! Your mouth and throat are a shared entrance. Then the paths split. Air goes to your lungs. Food goes to your stomach. Let's peek inside our simple body picture. Tap the puff of air or the apple to follow a path!","display":"One shared throat. Two different tubes!","audio":"audio/air-food-start.wav"},
+    {"id":"air-food-air","scene":"air-food","text":"Follow the blue dots! Air can enter through your nose or mouth. It travels down your windpipe, the air tube. That tube branches to your two lungs. Your lungs help get oxygen from the air into your body. Air comes back out along the same path!","display":"Air → windpipe → lungs","audio":"audio/air-food-air.wav"},
+    {"id":"air-food-food","scene":"air-food","text":"Here comes a little mouthful of chewed food! When you swallow, breathing pauses for a moment. A little flap helps cover the airway. Food goes into the other tube, called the esophagus. Its muscles squeeze food along to your stomach. Two tubes, two different jobs!","display":"Food → esophagus → stomach","audio":"audio/air-food-food.wav"}
+  ]
+}

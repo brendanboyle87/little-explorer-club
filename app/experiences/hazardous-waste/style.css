@@ -1,0 +1,26 @@
+.scene-screen[data-scene="hazardous-waste"] .scene-footer { position: static; pointer-events: auto; flex-shrink: 0; }
+.hw-station { box-sizing: border-box; height: 100%; min-height: 0; padding: 6px 12px 12px; display: flex; flex-direction: column; justify-content: center; align-items: center; color: #315f64; }
+.hw-prompt { margin: 0 0 8px; text-align: center; font-size: clamp(18px, 2.3vw, 26px); font-weight: 600; }
+.hw-progress { display: flex; gap: 12px; align-items: center; font: 600 clamp(12px, 1.6vw, 17px) system-ui,sans-serif; }
+.hw-progress span { padding: 5px 9px; border-radius: 20px; background: #e9eddf; }
+.hw-progress span[data-active="true"] { background: #287a76; color: #fffaf0; }
+.hw-progress i { font-style: normal; color: #92a49a; }
+.hw-picture { display: block; width: min(100%, 850px); height: auto; min-height: 150px; max-height: min(47vh, 440px); flex: 0 1 auto; }
+.hw-choices, .hw-actions { display: flex; align-items: center; justify-content: center; gap: 18px; margin-top: 4px; flex-shrink: 0; }
+.hw-station [hidden] { display: none; }
+.hw-station button { display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 78px; padding: 8px 16px; border: 0; border-radius: 22px; box-shadow: 0 5px 0 #205b59; background: #287a76; color: #fffdf4; font: 600 19px system-ui,sans-serif; cursor: pointer; touch-action: manipulation; }
+.hw-station button svg { width: 49px; height: 55px; flex-shrink: 0; }
+.hw-choices button { min-width: 165px; }
+.hw-choices button span { max-width: 100px; }
+.hw-choices b:empty { display: none; }
+.hw-again { background: #e1e9da !important; color: #315f64 !important; box-shadow: 0 5px 0 #c1cebe !important; }
+.hw-station button:active { transform: translateY(3px); box-shadow: 0 2px 0 #205b59; }
+.hw-station button:focus-visible { outline: 4px solid #d69b52; outline-offset: 4px; }
+.hw-parcel { animation: hw-arrive .45s ease-out both; transform-box: fill-box; transform-origin: center; }
+.hw-truck { animation: hw-drive 1s ease-out both; }
+@keyframes hw-arrive { from { opacity: .3; translate: -22px -10px; } to { opacity: 1; translate: 0 0; } }
+@keyframes hw-drive { from { translate: -90px 0; } to { translate: 0 0; } }
+@media (max-width: 440px) { .hw-station { padding-inline: 2px; } .hw-choices, .hw-actions { gap: 12px; } .hw-station button { padding: 8px 11px; font-size: 17px; } .hw-choices button { min-width: 145px; } .hw-progress { gap: 5px; } .hw-progress span { padding: 5px 7px; } }
+@media (max-height: 650px) { .hw-station { padding-top: 0; padding-bottom: 7px; } .hw-prompt { margin-bottom: 3px; font-size: 19px; } .hw-picture { min-height: 100px; } .hw-station button { min-height: 68px; } }
+@media (max-height: 450px) and (orientation: landscape) { .hw-station { display: grid; grid-template-columns: minmax(0, 1fr) 260px; grid-template-rows: minmax(136px, 1fr); gap: 0 8px; } .hw-prompt { display: none; } .hw-progress { display: none; } .hw-picture { height: 100%; width: 100%; max-height: none; } .hw-choices, .hw-actions { flex-direction: column; gap: 8px; margin: 0; } .hw-station button { min-height: 64px; width: 220px; padding: 4px 12px; font-size: 17px; } .hw-station button svg { height: 45px; width: 41px; } .hw-choices button span { max-width: none; } }
+@media (prefers-reduced-motion: reduce) { .hw-parcel, .hw-truck { animation: none; } }

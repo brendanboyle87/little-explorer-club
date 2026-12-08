@@ -1,0 +1,94 @@
+{
+  "reviewed": "2026-10-05",
+  "caveats": [
+    "Every scene is schematic and not to scale. The glowing disk is nearby hot matter, not the event horizon. The dotted line is a teaching overlay; the true horizon is invisible. Colors and shapes are artistic.",
+    "Only some sufficiently massive stars form black holes. The collapse animation omits the many details of stellar evolution and possible supernovae.",
+    "Flight uses a toy movement rule, not a general relativity simulation. Stretching illustrates tidal gravity and is not a precise prediction at this horizon. Crossing is detected using the toy's center. Reset creates a new imaginary trip; it does not escape the black hole.",
+    "Gaia BH1 is a dormant stellar-mass black hole about 1,560 light-years away, in Ophiuchus, with a Sun-like companion star. This is the closest black hole scientists have found, not proof there are no nearer undiscovered ones. It poses no threat to Earth at its distance. The journey stages are schematic.",
+    "A light-year is a distance: how far light travels in a year. A journey from Gaia BH1 to Earth at light speed would take roughly 1,560 years.",
+    "The interior animation is imagination, not an observed view, a wormhole, or a portal. General relativity predicts a singularity. Whether that is a physical structure is unknown; the prediction may mark the theory's limits, where a quantum description of gravity is needed.",
+    "Star formation, galaxy growth and galaxy encounters take enormous amounts of time. The time wheel deliberately compresses time; touch controls change a teaching model, not real astronomical objects. Dragging gas represents gravity gathering material.",
+    "A protostar can emit light from contraction before sustained hydrogen fusion begins. The newborn star shown is one illustrative example; the activity does not prescribe a universal size, color or exact formation time.",
+    "Star colors represent approximate visible surface colors and temperatures. Red is cooler than blue, but all these stars are hot. The slider compares model stars; stars do not all evolve from red to blue. Dust and telescope filters can also affect observed colors. The Sun appears white from space.",
+    "Galaxy formation includes dark matter, gas cooling, star formation, accretion and mergers. The diffuse dotted halo represents a gravitational framework, including dark matter. The toy omits the many details of cosmology. Galaxies are not all spirals and do not form by falling into a central black hole.",
+    "Galaxy encounters are authored qualitative illustrations, not N-body calculations. The three paths demonstrate a bound direct encounter, a bound grazing encounter and an unbound flyby. Initial positions change the pictured route, not a calculated binding energy. Merger outcomes depend on speed, mass, gas and geometry. Star formation is not guaranteed in every encounter. A merged system is shown as a diffuse, differently shaped galaxy, not instantly as a tidy spiral.",
+    "Stars rarely collide directly in galaxy encounters because of their enormous separations. Gas clouds can interact and compress; the highlighted knots are young star groups. Tidal tails contain stars and gas. The drawn dotted zoom lens is an aid to inspection, not a physical telescope hovering over a galaxy.",
+    "NGC 346 lies in the Small Magellanic Cloud, a dwarf galaxy near the Milky Way. This original illustration is inspired by the region and is not an observed image or a map of individual measured stars. Infrared light can penetrate some dusty regions better than visible light; it does not remove dust or reveal everything."
+  ],
+  "sources": [
+    {
+      "title": "NASA · Black holes: basics, gravity, and Gaia BH1",
+      "url": "https://science.nasa.gov/universe/black-holes/"
+    },
+    {
+      "title": "NASA · Anatomy: horizons, light bending, and the uncertain center",
+      "url": "https://science.nasa.gov/universe/black-holes/anatomy/"
+    },
+    {
+      "title": "ESA · Gaia BH1: 1,560 light-years away",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_discovers_a_new_family_of_black_holes"
+    },
+    {
+      "title": "NASA · Star formation and stellar lifecycles",
+      "url": "https://science.nasa.gov/mission/webb/star-lifecycle/"
+    },
+    {
+      "title": "NASA · Stars and surface temperatures",
+      "url": "https://science.nasa.gov/exoplanets/stars/"
+    },
+    {
+      "title": "NASA · Galaxy formation and dark matter",
+      "url": "https://science.nasa.gov/mission/webb/galaxies-over-time/"
+    },
+    {
+      "title": "NASA · The Antennae: encounters, tidal tails and star formation",
+      "url": "https://science.nasa.gov/image-article/apod-2017-april-28-exploring-the-antennae/"
+    },
+    {
+      "title": "NASA · Young star clusters in galaxy collisions",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-traces-string-of-pearls-star-clusters-in-galaxy-collisions/"
+    },
+    {
+      "title": "ESA/Webb · NGC 346 in the Small Magellanic Cloud",
+      "url": "https://esawebb.org/news/weic2301/"
+    }
+  ],
+  "lessons": {
+    "formation": {
+      "title": "Meet a black hole",
+      "lesson": "A massive star can collapse into a black hole. Gravity bends light; the event horizon is a boundary, not a solid surface. Distant objects can stay in orbit."
+    },
+    "flight": {
+      "title": "Little rocket, big adventure",
+      "lesson": "Drag a toy ship outside and across the event horizon. Crossing is one way; the reset button starts a fresh imaginary trip."
+    },
+    "distance": {
+      "title": "A very faraway neighbor",
+      "lesson": "Gaia BH1 is the closest black hole scientists have found. This journey is schematic, not to scale. A light-year measures distance."
+    },
+    "inside": {
+      "title": "Into the great unknown",
+      "lesson": "We cannot receive signals from inside the horizon. The abstract ending represents uncertainty, not an observed view of a black hole's interior."
+    },
+    "starbirth": {
+      "title": "Make a baby star",
+      "lesson": "Gas gathers under gravity, contracts and heats. The forming star glows before sustained hydrogen fusion powers it. The toy compresses a long process into seconds."
+    },
+    "starcolors": {
+      "title": "The colors of stars",
+      "lesson": "A star’s visible color is related to its surface temperature: red stars are cooler than blue stars, but all are hot. This model compares temperatures, not stages in every star’s life."
+    },
+    "galaxybirth": {
+      "title": "Grow a galaxy",
+      "lesson": "Gas collects in gravitational structures, forms stars, and grows into galaxies. Dark matter helps provide the gravitational framework. Galaxies grow through gas accretion and mergers."
+    },
+    "collision": {
+      "title": "Make galaxies dance",
+      "lesson": "Gravity distorts galaxies and changes their orbits. Stars usually pass without direct collisions; gas can compress and form new stars. Bound encounters may merge after repeated passages; a flyby can leave two separate galaxies."
+    },
+    "nursery": {
+      "title": "A Magellanic star nursery",
+      "lesson": "NGC 346 is a star-forming region in the Small Magellanic Cloud, a nearby dwarf galaxy. The movable infrared telescope lens reveals stylized young stars hidden in dusty gas. This is an illustration, not a telescope image."
+    }
+  }
+}

@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+work/
+output/
+*.log
+*.tmp.wav
+node_modules/
+.wrangler/
+.playwright-cli/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+# Generated narration and its manifest are intentionally tracked.
+# Model weights stay in Hugging Face's cache, outside the repository.
+
+# Machine-specific deployment targets and access policies.
+wrangler.private.jsonc
+cloudflare-access.json

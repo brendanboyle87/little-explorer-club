@@ -1,0 +1,10 @@
+{
+  "clips": ["before-dinosaurs-start", "before-dinosaurs-sail", "before-dinosaurs-forest", "before-dinosaurs-sea", "before-dinosaurs-microbes"],
+  "narration": [
+    {"id":"before-dinosaurs-start","scene":"before-dinosaurs","text":"Earth was full of life before dinosaurs! Meet Dimetrodon, with a tall sail on its back. It lived before the dinosaurs. Tap the left arrow on our time wheel to travel even farther back. You can tap the animal, too!","display":"Earth was full of life before dinosaurs!","audio":"audio/before-dinosaurs-start.wav"},
+    {"id":"before-dinosaurs-sail","scene":"before-dinosaurs","text":"Meet Dimetrodon! See the tall sail on its back? This animal walked on land millions of years before the first dinosaurs. Dimetrodon wasn't a dinosaur. It was a distant relative of mammals, like us!","display":"Dimetrodon lived before dinosaurs.","audio":"audio/before-dinosaurs-sail.wav"},
+    {"id":"before-dinosaurs-forest","scene":"before-dinosaurs","text":"Farther back, huge swamp forests grew! Tall plants and ferns lived here. Some insects grew very big. Look at this giant dragonfly-like insect! Plants and insects were here long before dinosaurs.","display":"Huge plants and big insects came before dinosaurs.","audio":"audio/before-dinosaurs-forest.wav"},
+    {"id":"before-dinosaurs-sea","scene":"before-dinosaurs","text":"Farther back again, the seas were full of animals! This one is a trilobite. It had a hard shell and lots of little legs underneath. Tap it to watch it scuttle. No dinosaurs yet!","display":"Trilobites lived in ancient seas.","audio":"audio/before-dinosaurs-sea.wav"},
+    {"id":"before-dinosaurs-microbes","scene":"before-dinosaurs","text":"Now we're billions of years back! Tiny living things called microbes lived in the sea. They were much too small to see with just your eyes. Our pretend magnifier makes them look big! Life began long, long before dinosaurs.","display":"Tiny ocean life came billions of years before dinosaurs.","audio":"audio/before-dinosaurs-microbes.wav"}
+  ]
+}

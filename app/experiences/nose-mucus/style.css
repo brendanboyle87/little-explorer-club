@@ -1,0 +1,15 @@
+.scene-screen[data-scene="nose-mucus"] .scene-footer { position: static; pointer-events: auto; flex-shrink: 0; }
+.mucus-lab { box-sizing: border-box; height: 100%; min-height: 0; padding: 0 8px 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #315f64; }
+.mucus-prompt { margin: 0 0 5px; text-align: center; font-size: clamp(18px,2.3vw,25px); font-weight: 600; min-height: 1.3em; }
+.mucus-picture { display: block; width: min(100%,700px); height: auto; min-height: 140px; flex: 0 1 auto; max-height: min(51vh,440px); }
+.mucus-controls { display: flex; justify-content: center; gap: clamp(20px,5vw,50px); margin-top: 10px; flex-shrink: 0; }
+.mucus-controls button { position: relative; display: flex; align-items: center; justify-content: center; gap: 9px; min-width: 160px; min-height: 78px; padding: 8px 16px; border: 0; border-radius: 23px; background: #287a76; color: #fffdf4; box-shadow: 0 5px 0 #205b59; font: 600 21px system-ui,sans-serif; cursor: pointer; touch-action: manipulation; }
+.mucus-controls svg { width: 45px; height: 45px; flex-shrink: 0; }
+.mucus-controls b { position: absolute; right: -7px; top: -10px; display: none; border-radius: 50%; width: 29px; height: 29px; background: #fff5d8; color: #287a76; border: 2px solid #83b3a1; font-size: 21px; }
+.mucus-controls [data-found="true"] b { display: block; }
+.mucus-controls button:disabled { cursor: default; opacity: .48; }
+.mucus-controls button:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 2px 0 #205b59; }
+.mucus-controls button:focus-visible { outline: 4px solid #b57d3d; outline-offset: 5px; }
+@media (max-width: 480px) { .mucus-controls { gap: 20px; } .mucus-controls button { min-width: 135px; padding: 8px; font-size: 17px; gap: 4px; } .mucus-controls svg { width: 35px; } .mucus-prompt { font-size: 17px; } }
+@media (max-height: 650px) { .mucus-lab { padding-bottom: 6px; } .mucus-controls button { min-height: 68px; } .mucus-picture { min-height: 110px; } .mucus-prompt { font-size: 19px; } }
+@media (max-height: 450px) and (orientation: landscape) { .mucus-lab { display: grid; grid-template-columns: minmax(0,1fr) 175px; grid-template-rows: auto minmax(90px,1fr); gap: 0 8px; } .mucus-prompt { grid-column: 1 / 3; } .mucus-picture { height: 100%; width: 100%; min-height: 90px; max-height: none; } .mucus-controls { flex-direction: column; gap: 16px; margin: 0; } .mucus-controls button { min-width: 145px; min-height: 64px; padding: 4px 8px; font-size: 18px; } .mucus-controls svg { width: 37px; height: 37px; } }

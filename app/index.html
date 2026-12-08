@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#fffcf6" />
+    <meta
+      name="description"
+      content="Big questions become little adventures. Explore with pictures, touch, and a friendly voice."
+    />
+    <title>Little Explorer Club</title>
+    <link rel="icon" href="assets/club-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="club.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body data-theme="club">
+    <div class="curiosity-pattern" aria-hidden="true"></div>
+    <div class="space-dust" aria-hidden="true"></div>
+    <main id="explorer" aria-label="Little Explorer Club">
+      <section
+        id="home-screen"
+        class="screen home-screen"
+        aria-labelledby="home-title"
+      >
+        <header class="brand-bar">
+          <button id="menu-home" class="round-control menu-home" aria-label="Back to the library" hidden><svg aria-hidden="true"><use href="#next"></use></svg></button>
+          <div class="brand"><img src="assets/club-mark.svg" alt="" /><span class="brand-copy"><span>Little Explorer Club</span><small>Discovery Lab</small></span></div>
+          <svg class="lab-detail" viewBox="0 0 80 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m39 7 15 9-16 27-15-9Z M27 38l-4 7 8 5 5-7 M30 12l4-7 14 8 M51 26a23 23 0 0 1-2 40 M17 56h29 M36 59v12 M18 71h43v5H18Z"/><circle cx="47" cy="38" r="8"/></g></svg>
+          <nav class="brand-controls" aria-label="Sound and display">
+            <button id="welcome-replay" class="round-control home-speaker" aria-label="Listen to the welcome"><svg aria-hidden="true"><use href="#speaker"></use></svg></button>
+            <button id="fullscreen-button" class="round-control fullscreen-button" aria-label="Enter fullscreen" aria-pressed="false" title="Full screen"><svg aria-hidden="true"><use href="#fullscreen"></use></svg></button>
+          </nav>
+        </header>
+        <div id="library-scroll" class="library-scroll" tabindex="-1">
+          <div class="home-heading">
+            <h1 id="home-title">Latest discovery</h1>
+            <p class="home-subtitle" id="home-subtitle"></p>
+          </div>
+          <section id="featured" class="featured" aria-label="Latest discovery" hidden><div id="featured-card"></div></section>
+          <h2 id="category-heading" class="discovery-heading" hidden>Previous discoveries</h2>
+          <nav id="adventures" class="adventures" aria-label="Explore by category"></nav>
+          <p id="empty-library" hidden>New adventures are on their way.</p>
+        </div>
+      </section>
+
+      <section
+        id="scene-screen"
+        class="screen scene-screen"
+        hidden
+        aria-labelledby="scene-title"
+      >
+        <header class="scene-header">
+          <nav class="scene-nav" aria-label="Adventure navigation">
+            <button id="activity-back" class="round-control activity-back" aria-label="Back to this explorer's activities">
+              <svg aria-hidden="true"><use href="#next"></use></svg>
+            </button>
+            <button id="home-button" class="round-control" aria-label="Go to Little Explorer Club">
+              <svg aria-hidden="true"><use href="#home"></use></svg>
+            </button>
+          </nav>
+          <div class="scene-heading">
+            <p class="eyebrow" id="scene-kicker">YOUR NEXT DISCOVERY</p>
+            <h1 id="scene-title"></h1>
+          </div>
+        </header>
+        <div
+          id="playfield"
+          class="playfield"
+          role="group"
+          aria-label="Illustrated space scene"
+        >
+          <canvas
+            id="space-canvas"
+            aria-label="Animated, schematic space illustration"
+          ></canvas>
+          <div id="activity-ui" class="activity-ui" hidden></div>
+          <button
+            id="space-toy"
+            class="space-toy"
+            hidden
+            aria-label="Spaceship. Drag to explore; arrow keys move, Home resets."
+          >
+            <svg aria-hidden="true"><use href="#rocket"></use></svg>
+          </button>
+          <div id="drag-cue" class="drag-cue" hidden aria-hidden="true">
+            <svg><use href="#hand"></use></svg><span>↔</span>
+          </div>
+          <div
+            id="horizon-label"
+            class="horizon-label"
+            hidden
+            aria-hidden="true"
+          >
+            EVENT HORIZON
+          </div>
+          <div id="journey-badge" class="journey-badge" hidden>
+            Schematic · not to scale
+          </div>
+          <div id="mystery-mark" class="mystery-mark" hidden aria-hidden="true">
+            ?
+          </div>
+        </div>
+        <div id="module-stage" class="module-stage" role="group" aria-label="Interactive adventure" hidden></div>
+        <footer class="scene-footer">
+          <p id="scene-caption" class="scene-caption"></p>
+          <div class="scene-dock">
+            <button
+              id="replay-button"
+              class="round-control replay-button"
+              aria-label="Replay narration"
+            >
+              <svg aria-hidden="true"><use href="#speaker"></use></svg>
+            </button>
+            <div id="activity-controls" class="activity-controls" hidden></div>
+            <button
+              id="previous-button"
+              class="round-control previous-button"
+              aria-label="Previous part"
+            >
+              <svg aria-hidden="true"><use href="#next"></use></svg>
+            </button>
+            <div
+              id="step-dots"
+              class="step-dots"
+              role="img"
+              aria-label="Story progress"
+            ></div>
+            <span id="flight-status" class="flight-status" hidden
+              ><span></span>Outside the horizon</span
+            >
+            <button
+              id="next-button"
+              class="round-control next-button"
+              aria-label="Next part"
+            >
+              <svg aria-hidden="true"><use href="#next"></use></svg>
+            </button>
+            <button
+              id="reset-button"
+              class="round-control reset-button"
+              hidden
+              aria-label="Reset adventure"
+            >
+              <svg aria-hidden="true"><use href="#reset"></use></svg>
+            </button>
+          </div>
+        </footer>
+      </section>
+
+      <p
+        id="audio-status"
+        class="audio-status"
+        role="status"
+        aria-live="polite"
+      ></p>
+      <p id="narration-transcript" class="sr-only" aria-live="polite"></p>
+      <noscript
+        ><p class="load-error">
+          Please enable JavaScript to explore.
+        </p></noscript
+      >
+    </main>
+  </body>
+</html>

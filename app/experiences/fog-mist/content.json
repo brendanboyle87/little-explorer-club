@@ -1,0 +1,10 @@
+{
+  "clips": ["fog-mist-start", "fog-mist-mist", "fog-mist-fog", "fog-mist-warming", "fog-mist-clear"],
+  "narration": [
+    {"id": "fog-mist-start", "scene": "fog-mist", "text": "Where does fog come from? Water from puddles and wet ground can become an invisible gas called water vapor. It mixes with the air. Tap the moon to cool our damp meadow!", "display": "Cool the damp air.", "audio": "audio/fog-mist-start.wav"},
+    {"id": "fog-mist-mist", "scene": "fog-mist", "text": "The damp air cooled! Some water vapor turned into tiny liquid drops, floating near the ground. This is mist. The big circle shows the drops much bigger. Cool it again!", "display": "Mist: tiny floating water drops.", "audio": "audio/fog-mist-mist.wav"},
+    {"id": "fog-mist-fog", "scene": "fog-mist", "text": "Where did our rabbit go? More tiny drops make it harder to see. That's fog, a cloud near the ground! Mist is easier to see through. Tap the sun to warm our meadow.", "display": "Fog is a cloud near the ground!", "audio": "audio/fog-mist-fog.wav"},
+    {"id": "fog-mist-warming", "scene": "fog-mist", "text": "Warming can turn the water drops back into invisible water vapor. Our fog is thinning! Tap the sun again to find the rabbit.", "display": "Warming: the drops evaporate.", "audio": "audio/fog-mist-warming.wav"},
+    {"id": "fog-mist-clear", "scene": "fog-mist", "text": "Look! We can see our rabbit again. The drops have turned back into invisible water vapor. The water is still in the air! Cool our damp meadow to make a little cloud again.", "display": "Clear again. Water vapor is invisible.", "audio": "audio/fog-mist-clear.wav"}
+  ]
+}

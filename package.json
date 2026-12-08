@@ -1,0 +1,15 @@
+{
+  "name": "little-explorer-club",
+  "private": true,
+  "scripts": {
+    "check": "python3 scripts/experience.py check",
+    "check:deployment": "node scripts/check_deployment.mjs",
+    "dev:cloudflare": "wrangler dev --port 8787",
+    "deploy:dry-run": "wrangler deploy --dry-run --outdir work/cloudflare",
+    "deploy": "wrangler deploy --config wrangler.private.jsonc",
+    "deploy:check": "wrangler deploy --config wrangler.private.jsonc --dry-run --outdir work/cloudflare"
+  },
+  "devDependencies": {
+    "wrangler": "4.151.2"
+  }
+}

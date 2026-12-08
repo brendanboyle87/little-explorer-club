@@ -1,0 +1,30 @@
+{
+  "clips": [
+    "nose-mucus-start",
+    "nose-mucus-trap",
+    "nose-mucus-sweep"
+  ],
+  "narration": [
+    {
+      "id": "nose-mucus-start",
+      "scene": "nose-mucus",
+      "text": "Your nose makes mucus, also called snot! It's mostly water, mixed with salts and special proteins called mucins. Those proteins help make it slippery and sticky. Mucus keeps the inside of your nose moist. Our picture makes everything much bigger. Tap the dusty puff to see another job!",
+      "display": "Mostly water + proteins + salts",
+      "audio": "audio/nose-mucus-start.wav"
+    },
+    {
+      "id": "nose-mucus-trap",
+      "scene": "nose-mucus",
+      "text": "Look, the dust got stuck! Sticky mucus catches little bits of dust as air flows through your nose. It can catch germs, too. That helps protect your body. The purple curls stand for those sticky mucin proteins. Now tap the tiny sweeping hairs!",
+      "display": "Sticky mucus catches dust",
+      "audio": "audio/nose-mucus-trap.wav"
+    },
+    {
+      "id": "nose-mucus-sweep",
+      "scene": "nose-mucus",
+      "text": "Tiny hairs called cilia carry the mucus and trapped bits toward the back of your throat. You usually swallow it without noticing! Your nose keeps making mucus, so its lining stays moist and ready to help. Catch and carry! Try another dusty puff.",
+      "display": "Tiny hairs carry mucus toward your throat",
+      "audio": "audio/nose-mucus-sweep.wav"
+    }
+  ]
+}

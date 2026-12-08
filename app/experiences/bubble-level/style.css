@@ -1,0 +1,34 @@
+.scene-screen[data-scene="bubble-level"] .scene-footer { position: static; pointer-events: auto; flex-shrink: 0; }
+.bl-workshop { height: 100%; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 8px 10px 14px; color: #315f64; box-sizing: border-box; }
+.bl-steps { display: flex; gap: 20px; align-items: center; }
+.bl-steps > span { display: flex; gap: 7px; align-items: center; padding: 5px 12px; border: 2px solid #d5dace; border-radius: 30px; background: #fffdf5; }
+.bl-steps > span[data-done="true"] { border-color: #6aa08b; background: #e3efdb; }
+.bl-steps svg { width: 30px; height: 30px; }
+.bl-steps span span { font-size: 16px; font-weight: bold; }
+.bl-prompt { text-align: center; font-size: clamp(18px, 2.1vw, 26px); font-weight: 600; margin: 12px 0 0; }
+.bl-picture { display: block; width: min(100%, 780px); height: 0; min-height: 110px; max-height: 37vh; flex: 1 1 0; }
+.bl-build { display: flex; align-items: center; justify-content: center; gap: 16px; border: 0; border-radius: 24px; padding: 10px 24px; background: #287a76; color: #fffdf4; font: inherit; font-size: 21px; cursor: pointer; box-shadow: 0 5px 0 #205b59; flex-shrink: 0; }
+.bl-build svg { width: 40px; height: 40px; }
+.bl-build b { font-size: 30px; }
+.bl-actions { display: flex; flex-direction: column; align-items: center; gap: 8px; flex-shrink: 0; }
+.bl-fill-tools { display: flex; justify-content: center; gap: 12px; }
+.bl-fill-tools button { display: flex; align-items: center; justify-content: center; gap: 3px; width: 78px; padding: 6px; background: #e0eee0; color: #315f64; border: 2px solid #9bbb9c; border-radius: 18px; cursor: pointer; }
+.bl-fill-tools svg { width: 32px; height: 36px; }
+.bl-fill-tools b { font-size: 25px; }
+.bl-motion { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 8px auto 0; padding: 6px 18px; font: inherit; font-size: 17px; background: #e0eee0; color: #315f64; border: 2px solid #9bbb9c; border-radius: 18px; cursor: pointer; }
+.bl-motion[aria-pressed="true"] { background: #c8e2d6; border-color: #287a76; }
+.bl-motion svg { width: 30px; height: 40px; }
+.bl-motion-status { font-size: 14px; min-height: 18px; text-align: center; margin: 4px 0 0; }
+.bl-build:active { transform: translateY(3px); box-shadow: 0 2px 0 #205b59; }
+.bl-build:focus-visible, .bl-tilt input:focus-visible { outline: 4px solid #d69b52; outline-offset: 5px; }
+.bl-tilt { width: min(100%, 620px); flex-shrink: 0; }
+.bl-slider-row { display: flex; gap: 10px; align-items: center; }
+.bl-slider-row svg { width: 44px; height: 46px; flex-shrink: 0; }
+.bl-tilt input { width: 100%; min-width: 0; height: 60px; margin: 0; accent-color: #287a76; cursor: pointer; background: transparent; -webkit-appearance: none; appearance: none; }
+.bl-tilt input::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 44px; height: 44px; border: 4px solid #fffdf4; border-radius: 50%; background: #287a76; box-shadow: 0 0 0 2px #287a76; margin-top: -16px; }
+.bl-tilt input::-webkit-slider-runnable-track { height: 12px; background: linear-gradient(90deg, #c6d8c8 47%, #d7a85a 47%, #d7a85a 53%, #c6d8c8 53%); border-radius: 10px; }
+.bl-tilt input::-moz-range-thumb { width: 38px; height: 38px; border: 4px solid #fffdf4; border-radius: 50%; background: #287a76; }
+.bl-tilt input::-moz-range-track { height: 12px; background: #c6d8c8; border-radius: 10px; }
+.bl-result { text-align: center; margin: 4px 0 0; font-size: 17px; font-weight: 600; }
+@media (max-height: 650px) { .bl-workshop { padding: 0 5px 8px; } .bl-steps { display: none; } .bl-prompt { margin: 0; font-size: 19px; } .bl-picture { max-height: 34vh; } }
+@media (max-height: 450px) and (orientation: landscape) { .bl-workshop { display: grid; grid-template-columns: 1fr 250px; grid-template-rows: auto minmax(110px, 1fr); gap: 4px 10px; } .bl-prompt { grid-column: 1 / 3; } .bl-picture { width: 100%; height: 100%; max-height: 155px; min-height: 110px; } .bl-build { padding: 8px 12px; font-size: 18px; } .bl-result { font-size: 14px; } .bl-slider-row svg { width: 28px; } .bl-motion-status { display: none; } .bl-motion { margin-top: 4px; } .bl-tilt input { height: 45px; } .bl-actions { gap: 4px; } .bl-fill-tools { gap: 6px; } .bl-fill-tools button { width: 66px; } }

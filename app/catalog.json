@@ -1,0 +1,309 @@
+{
+  "version": 1,
+  "home": {
+    "title": "What shall we discover?",
+    "subtitle": "",
+    "welcome": "welcome"
+  },
+  "categories": [
+    {
+      "id": "space",
+      "title": "Space",
+      "subtitle": "Stars, galaxies, and wonderful mysteries.",
+      "art": "galaxy",
+      "color": "lavender",
+      "welcome": "welcome",
+      "theme": "space",
+      "cover": "assets/airy/space.png"
+    },
+    {
+      "id": "how-things-work",
+      "title": "How things work",
+      "subtitle": "Make, move, and discover.",
+      "art": "experiences/bubble-level/card.svg",
+      "color": "mint",
+      "welcome": "welcome",
+      "cover": "experiences/bubble-level/card.svg"
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "subtitle": "Little clouds. Big discoveries.",
+      "art": "experiences/fog-mist/card.svg",
+      "color": "blue",
+      "welcome": "welcome",
+      "cover": "experiences/fog-mist/card.svg"
+    },
+    {
+      "id": "prehistoric-life",
+      "title": "Prehistoric life",
+      "subtitle": "Travel back. Meet ancient life.",
+      "art": "experiences/before-dinosaurs/card.svg",
+      "color": "mint",
+      "welcome": "welcome",
+      "cover": "experiences/before-dinosaurs/card.svg"
+    },
+    {
+      "id": "my-body",
+      "title": "My body",
+      "subtitle": "Peek inside. Follow a path.",
+      "art": "experiences/air-food/card.svg",
+      "color": "peach",
+      "welcome": "welcome",
+      "cover": "experiences/air-food/card.svg"
+    }
+  ],
+  "collections": [
+    {
+      "id": "blackholes",
+      "category": "space",
+      "title": "Black Holes",
+      "subtitle": "Follow a wonderful mystery.",
+      "welcome": "blackholes-welcome",
+      "art": "black-hole",
+      "color": "peach"
+    },
+    {
+      "id": "stars",
+      "category": "space",
+      "title": "Stars",
+      "subtitle": "Little clouds. Wonderful stars.",
+      "welcome": "stars-welcome",
+      "art": "star",
+      "color": "blue"
+    },
+    {
+      "id": "galaxies",
+      "category": "space",
+      "title": "Galaxies",
+      "subtitle": "Huge families. Cosmic dances.",
+      "welcome": "galaxies-welcome",
+      "art": "galaxy",
+      "color": "lavender",
+      "cover": "assets/airy/galaxy-growth.svg"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "formation",
+      "title": "Meet a black hole",
+      "question": "How are black holes made?",
+      "category": "space",
+      "collection": "blackholes",
+      "art": "black-hole",
+      "color": "peach",
+      "published": "2026-10-04",
+      "archived": false,
+      "kind": "legacy"
+    },
+    {
+      "id": "flight",
+      "title": "Let’s fly!",
+      "question": "Can we escape a black hole?",
+      "category": "space",
+      "collection": "blackholes",
+      "art": "rocket",
+      "color": "blue",
+      "published": "2026-10-04",
+      "archived": false,
+      "kind": "legacy"
+    },
+    {
+      "id": "distance",
+      "title": "How far away?",
+      "question": "How far away is a black hole?",
+      "category": "space",
+      "collection": "blackholes",
+      "art": "earth",
+      "color": "mint",
+      "published": "2026-10-04",
+      "archived": false,
+      "kind": "legacy"
+    },
+    {
+      "id": "inside",
+      "title": "What’s inside?",
+      "question": "What is inside a black hole?",
+      "category": "space",
+      "collection": "blackholes",
+      "art": "mystery",
+      "color": "lavender",
+      "published": "2026-10-04",
+      "archived": false,
+      "kind": "legacy"
+    },
+    {
+      "id": "starbirth",
+      "title": "Make a baby star",
+      "question": "How are stars born?",
+      "category": "space",
+      "collection": "stars",
+      "art": "cloud-star",
+      "color": "peach",
+      "published": "2026-10-05",
+      "archived": false,
+      "kind": "legacy"
+    },
+    {
+      "id": "starcolors",
+      "title": "Star colors",
+      "question": "Why are stars different colors?",
+      "category": "space",
+      "collection": "stars",
+      "art": "color-stars",
+      "color": "blue",
+      "published": "2026-10-05",
+      "archived": false,
+      "kind": "legacy"
+    },
+    {
+      "id": "nursery",
+      "title": "Find baby stars",
+      "question": "Where are baby stars hiding?",
+      "category": "space",
+      "collection": "stars",
+      "art": "telescope",
+      "color": "mint",
+      "published": "2026-10-05",
+      "archived": false,
+      "kind": "legacy"
+    },
+    {
+      "id": "galaxybirth",
+      "title": "Grow a galaxy",
+      "question": "How do galaxies grow?",
+      "category": "space",
+      "collection": "galaxies",
+      "art": "galaxy",
+      "color": "lavender",
+      "published": "2026-10-05",
+      "archived": false,
+      "kind": "legacy",
+      "cover": "assets/airy/galaxy-growth.svg"
+    },
+    {
+      "id": "collision",
+      "title": "Galaxies dance",
+      "question": "What happens when galaxies meet?",
+      "category": "space",
+      "collection": "galaxies",
+      "art": "galaxy-pair",
+      "color": "peach",
+      "published": "2026-10-05",
+      "archived": false,
+      "kind": "legacy",
+      "cover": "assets/airy/galaxies.png"
+    },
+    {
+      "id": "bubble-level",
+      "title": "Make a bubble level",
+      "question": "How do they make the bubble level tool?",
+      "category": "how-things-work",
+      "art": "experiences/bubble-level/card.svg",
+      "color": "mint",
+      "published": "2026-10-20",
+      "archived": false,
+      "kind": "module",
+      "entry": "experiences/bubble-level/index.js",
+      "content": "experiences/bubble-level/content.json",
+      "cover": "experiences/bubble-level/card.svg"
+    },
+    {
+      "id": "fog-mist",
+      "title": "Make a little fog",
+      "question": "Where does fog or mist come from?",
+      "category": "weather",
+      "art": "experiences/fog-mist/card.svg",
+      "color": "blue",
+      "published": "2026-10-20",
+      "archived": false,
+      "kind": "module",
+      "entry": "experiences/fog-mist/index.js",
+      "content": "experiences/fog-mist/content.json",
+      "cover": "experiences/fog-mist/card.svg"
+    },
+    {
+      "id": "hazardous-waste",
+      "title": "A trip to the drop-off",
+      "question": "What happens at hazardous waste drop off?",
+      "category": "how-things-work",
+      "art": "experiences/hazardous-waste/card.svg",
+      "color": "mint",
+      "published": "2026-10-20",
+      "archived": false,
+      "kind": "module",
+      "entry": "experiences/hazardous-waste/index.js",
+      "content": "experiences/hazardous-waste/content.json",
+      "cover": "experiences/hazardous-waste/card.svg"
+    },
+    {
+      "id": "hail",
+      "title": "Grow a hailstone",
+      "question": "What is hail?",
+      "category": "weather",
+      "art": "experiences/hail/card.svg",
+      "color": "blue",
+      "published": "2026-10-20",
+      "archived": false,
+      "kind": "module",
+      "entry": "experiences/hail/index.js",
+      "content": "experiences/hail/content.json"
+    },
+    {
+      "id": "before-dinosaurs",
+      "title": "Before the dinosaurs",
+      "question": "What life was there before the dinosaurs?",
+      "category": "prehistoric-life",
+      "art": "experiences/before-dinosaurs/card.svg",
+      "color": "mint",
+      "published": "2026-10-22",
+      "archived": false,
+      "kind": "module",
+      "entry": "experiences/before-dinosaurs/index.js",
+      "content": "experiences/before-dinosaurs/content.json",
+      "cover": "experiences/before-dinosaurs/card.svg"
+    },
+    {
+      "id": "air-food",
+      "title": "Air and food: two tubes",
+      "question": "How do I have two tubes in my body, one for air and one for food?",
+      "category": "my-body",
+      "art": "experiences/air-food/card.svg",
+      "color": "peach",
+      "published": "2026-10-24",
+      "archived": false,
+      "kind": "module",
+      "entry": "experiences/air-food/index.js",
+      "content": "experiences/air-food/content.json",
+      "cover": "experiences/air-food/card.svg"
+    },
+    {
+      "id": "nose-mucus",
+      "title": "Your nose’s sticky helper",
+      "question": "What is the mucus in your nose?",
+      "category": "my-body",
+      "art": "experiences/nose-mucus/card.svg",
+      "color": "mint",
+      "published": "2026-10-26",
+      "archived": false,
+      "kind": "module",
+      "entry": "experiences/nose-mucus/index.js",
+      "content": "experiences/nose-mucus/content.json",
+      "cover": "experiences/nose-mucus/card.svg"
+    },
+    {
+      "id": "power-line-transformer",
+      "title": "Power line transformer",
+      "question": "How does a transformer for power lines work?",
+      "category": "how-things-work",
+      "art": "experiences/power-line-transformer/card.svg",
+      "color": "mint",
+      "published": "2026-11-20",
+      "archived": false,
+      "kind": "module",
+      "entry": "experiences/power-line-transformer/index.js",
+      "content": "experiences/power-line-transformer/content.json",
+      "cover": "experiences/power-line-transformer/card.svg"
+    }
+  ]
+}

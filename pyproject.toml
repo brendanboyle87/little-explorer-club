@@ -1,0 +1,19 @@
+[project]
+name = "black-hole-explorer"
+version = "1.0.0"
+description = "An audio-first, local planetarium toy for curious little explorers."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.34,<1",
+  "kokoro-mlx==0.1.2; sys_platform == 'darwin' and platform_machine == 'arm64'",
+  # Misaki's English pronunciation data: install now rather than downloading during synthesis.
+  "en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "httpx>=0.28,<1", "playwright>=1.51,<2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["browser: local Chromium and WebKit integration tests"]

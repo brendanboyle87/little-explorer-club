@@ -1,0 +1,10 @@
+{
+  "clips": ["hazardous-waste-start", "hazardous-waste-check", "hazardous-waste-sort", "hazardous-waste-oil", "hazardous-waste-garden"],
+  "narration": [
+    {"id": "hazardous-waste-start", "scene": "hazardous-waste", "text": "Welcome to our pretend waste drop-off! Hazardous means something could hurt people or nature if handled the wrong way. In real life, let grown-ups handle these containers. Here, tap a picture to follow its journey!", "display": "Choose a pretend container.", "audio": "audio/hazardous-waste-start.wav"},
+    {"id": "hazardous-waste-check", "scene": "hazardous-waste", "text": "A grown-up brings the waste to the drop-off. A trained worker checks what it is and how to handle it safely. Look at the gloves and goggles! Tap the arrow to watch the worker sort it.", "display": "A trained worker checks it.", "audio": "audio/hazardous-waste-check.wav"},
+    {"id": "hazardous-waste-sort", "scene": "hazardous-waste", "text": "Each kind has its own place. Workers keep different wastes apart, because some chemicals can react if mixed. Our container stays closed. Next, a truck takes it to a special facility. Where will this one go?", "display": "Different wastes stay apart.", "audio": "audio/hazardous-waste-sort.wav"},
+    {"id": "hazardous-waste-oil", "scene": "hazardous-waste", "text": "Off to oil recycling! Used motor oil can be cleaned and processed into useful oil again. That happens at a recycling facility, after the drop-off. Keeping it out of drains and soil helps protect water and living things. Try the other journey!", "display": "Used oil can become useful oil again.", "audio": "audio/hazardous-waste-oil.wav"},
+    {"id": "hazardous-waste-garden", "scene": "hazardous-waste", "text": "This old garden bug killer needs special care. Some chemicals go to a special facility that uses controlled heat to break them down. Workers carefully manage what is left, too. Different wastes need different journeys. That helps protect people, animals, and water!", "display": "Some waste needs special treatment.", "audio": "audio/hazardous-waste-garden.wav"}
+  ]
+}

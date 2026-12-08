@@ -1,0 +1,30 @@
+{
+  "clips": [
+    "power-line-transformer-start",
+    "power-line-transformer-inside",
+    "power-line-transformer-home"
+  ],
+  "narration": [
+    {
+      "id": "power-line-transformer-start",
+      "scene": "power-line-transformer",
+      "text": "See that can up on the pole? It's a transformer! It changes voltage. Think of voltage like an electrical push. Tap the magnifying glass to peek inside.",
+      "display": "A transformer changes voltage",
+      "audio": "audio/power-line-transformer-start.wav"
+    },
+    {
+      "id": "power-line-transformer-inside",
+      "scene": "power-line-transformer",
+      "text": "Electricity goes back and forth in the orange coil. That makes a changing magnetic field, shown in purple. It reaches the green coil, even though the two wires never touch. Count the loops! The green coil has fewer loops, so the voltage is lower on that side.",
+      "display": "Fewer loops give a lower voltage",
+      "audio": "audio/power-line-transformer-inside.wav"
+    },
+    {
+      "id": "power-line-transformer-home",
+      "scene": "power-line-transformer",
+      "text": "Look, the window lit up! The transformer lowered the voltage for the house. Other transformers raise the voltage so electricity can travel a long way and lose less energy on the trip.",
+      "display": "Lower voltage for the house",
+      "audio": "audio/power-line-transformer-home.wav"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+.scene-screen[data-scene="fog-mist"] .scene-footer { position: static; pointer-events: auto; flex-shrink: 0; }
+.fm-meadow { box-sizing: border-box; height: 100%; min-height: 0; padding: 8px 12px 14px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #315f64; }
+.fm-prompt { margin: 0 0 8px; text-align: center; font-size: clamp(18px, 2.3vw, 26px); font-weight: 600; }
+.fm-picture { display: block; width: min(100%, 850px); height: auto; min-height: 170px; flex: 0 1 auto; max-height: min(50vh, 470px); }
+.fm-weather { display: flex; align-items: center; gap: clamp(12px, 3vw, 30px); margin-top: 5px; flex-shrink: 0; }
+.fm-weather button { display: grid; grid-template-columns: 45px 1fr; align-items: center; gap: 0 8px; min-width: 115px; min-height: 78px; padding: 8px 15px; background: #287a76; color: #fffdf4; border: 0; border-radius: 23px; box-shadow: 0 5px 0 #205b59; font: 600 19px system-ui, sans-serif; cursor: pointer; touch-action: manipulation; }
+.fm-weather svg { width: 45px; height: 45px; grid-row: 1 / 3; }
+.fm-weather b { font-size: 21px; line-height: 1; }
+.fm-weather button:disabled { color: #6a807a; background: #dce6d9; box-shadow: 0 5px 0 #c0cebd; cursor: default; }
+.fm-weather button:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 2px 0 #205b59; }
+.fm-weather button:focus-visible { outline: 4px solid #d69b52; outline-offset: 5px; }
+.fm-stages { display: flex; flex-direction: column; gap: 6px; }
+.fm-stages i { display: block; width: 9px; height: 9px; border: 2px solid #94aaa1; border-radius: 50%; background: #f7f6e9; }
+.fm-stages i[data-active="true"] { background: #287a76; border-color: #287a76; }
+@media (max-height: 650px) { .fm-meadow { padding: 0 5px 8px; } .fm-picture { min-height: 120px; } .fm-prompt { font-size: 19px; margin-bottom: 0; } .fm-weather button { min-height: 68px; } }
+@media (max-height: 450px) and (orientation: landscape) { .fm-meadow { display: grid; grid-template-columns: minmax(0, 1fr) 230px; grid-template-rows: auto minmax(100px, 1fr); gap: 0 12px; } .fm-prompt { grid-column: 1 / 3; } .fm-picture { height: 100%; width: 100%; min-height: 100px; } .fm-weather { gap: 12px; flex-wrap: wrap; justify-content: center; margin: 0; } .fm-weather button { min-width: 102px; min-height: 66px; padding: 6px 10px; font-size: 17px; grid-template-columns: 36px 1fr; } .fm-weather svg { width: 36px; height: 36px; } .fm-stages { display: none; } }
