@@ -828,6 +828,42 @@
       "model": "mlx-community/Kokoro-82M-bf16",
       "sample_rate": 24000,
       "duration": 12.25
+    },
+    "bruise-start": {
+      "hash": "66a648c6af9dd0be250be6bce9dbd4465b37033d1e0746def9e84c22b33864bf",
+      "audio": "audio/bruise-start.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 9.4
+    },
+    "bruise-bump": {
+      "hash": "2d40584a6ed958a4eeca6540b6180226725c06e287be2a5406253e868072c993",
+      "audio": "audio/bruise-bump.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 13.6
+    },
+    "bruise-fade": {
+      "hash": "578eafff180b70496c986667d7340721cc7cdc5c34a66543ade179cfdee3b24d",
+      "audio": "audio/bruise-fade.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 12.2
+    },
+    "bruise-clear": {
+      "hash": "89e82fb45fc03e10ca2c953079c78255b334b873ea289cce6e5d167371a05941",
+      "audio": "audio/bruise-clear.wav",
+      "voice": "af_heart",
+      "speed": 0.92,
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "sample_rate": 24000,
+      "duration": 12.2
     }
   }
 }

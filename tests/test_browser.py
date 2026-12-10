@@ -1327,3 +1327,94 @@ def test_power_line_transformer_lights_the_house(browsers, base_url, engine, dim
         assert not failures, failures
     finally:
         context.close()
+
+
+@pytest.mark.parametrize('engine,dimensions', [
+    ('chromium', (1024, 600)), ('webkit', (600, 1024)),
+    ('webkit', (390, 844)), ('webkit', (844, 390)),
+])
+def test_bruise_bump_and_fade(browsers, base_url, engine, dimensions):
+    context = browsers[engine].new_context(
+        viewport={'width': dimensions[0], 'height': dimensions[1]}, has_touch=True
+    )
+    page = context.new_page()
+    errors = []
+    page.on('pageerror', lambda error: errors.append(str(error)))
+    page.on('console', lambda msg: errors.append(msg.text) if msg.type == 'error' else None)
+    page.on('response', lambda response: errors.append(response.url) if response.status >= 400 else None)
+    page.add_init_script('''window.bruiseAudio = [];
+        const NativeAudio = window.Audio;
+        window.Audio = function (...args) {
+            const audio = new NativeAudio(...args);
+            window.bruiseAudio.push(audio);
+            return audio;
+        };
+    ''')
+    shots = ROOT / 'work/playwright/bruise'
+    shots.mkdir(parents=True, exist_ok=True)
+    prefix = f'{engine}-{dimensions[0]}x{dimensions[1]}'
+
+    def clip_playing(clip):
+        wait_until(page, f"""window.bruiseAudio.some(audio =>
+            audio.src.includes('bruise-{clip}.wav') && !audio.paused && audio.currentTime > .05)""")
+
+    try:
+        page.goto(base_url)
+        page.wait_for_selector('body[data-ready="true"]')
+        open_category_activity(page, "my-body", "bruise")
+        bruise_card = page.locator('#adventures [data-scene="bruise"]')
+        bump = page.get_by_role('button', name='Pretend bump')
+        time_passes = page.get_by_role('button', name='Time passes')
+        expect(bump).to_be_enabled()
+        expect(time_passes).to_be_disabled()
+        clip_playing('start')
+        check_onscreen(page, '.bruise-controls button, #replay-button, #reset-button, #activity-back')
+        assert min(bump.bounding_box()['height'], time_passes.bounding_box()['height']) >= 64
+        page.screenshot(path=str(shots / f'{prefix}-start.png'))
+
+        bump.tap()
+        clip_playing('bump')
+        assert state(page)['activity'] == {
+            'stage': 'bump', 'vesselLeaking': True, 'mark': 'purple', 'skinIntact': True,
+        }
+        expect(page.locator('.bruise-leak')).to_be_visible()
+        expect(bump).to_be_disabled()
+        check_onscreen(page, '.bruise-controls button')
+        page.screenshot(path=str(shots / f'{prefix}-bump.png'), animations='disabled')
+
+        time_passes.tap()
+        clip_playing('fade')
+        expect(page.locator('.bruise-gold')).to_be_visible()
+        expect(page.locator('.bruise-leak')).to_be_hidden()
+        assert not state(page)['activity']['vesselLeaking']
+        page.screenshot(path=str(shots / f'{prefix}-fade.png'))
+        page.locator('#activity-back').tap()
+        bruise_card.tap()
+        expect(page.locator('.bruise-gold')).to_be_visible()
+        assert state(page)['activity']['stage'] == 'fade'
+
+        time_passes.tap()
+        clip_playing('clear')
+        assert state(page)['activity']['mark'] == 'none'
+        expect(page.locator('.bruise-spot').first).to_be_hidden()
+        expect(page.locator('.bruise-healed-art')).to_be_visible()
+        expect(time_passes).to_be_disabled()
+        expect(bump).to_be_enabled()
+        page.screenshot(path=str(shots / f'{prefix}-clear.png'))
+        page.locator('#replay-button').tap()
+        clip_playing('clear')
+
+        page.locator('#reset-button').tap()
+        clip_playing('start')
+        assert state(page)['activity']['stage'] == 'start'
+        expect(time_passes).to_be_disabled()
+        page.emulate_media(reduced_motion='reduce')
+        bump.press('Enter')
+        expect(page.locator('.bruise-leak')).to_be_visible()
+        assert page.locator('.bruise-leak').evaluate('node => getComputedStyle(node).animationName') == 'none'
+        time_passes.press('Enter')
+        assert state(page)['activity']['stage'] == 'fade'
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+        assert not errors, errors
+    finally:
+        context.close()

@@ -1,0 +1,38 @@
+{
+  "clips": [
+    "bruise-start",
+    "bruise-bump",
+    "bruise-fade",
+    "bruise-clear"
+  ],
+  "narration": [
+    {
+      "id": "bruise-start",
+      "scene": "bruise",
+      "text": "Let's zoom in on a knee! See the tiny tube under the skin? It's called a blood vessel, and blood flows through it. Tap the star for a pretend bump.",
+      "display": "Tiny blood vessels run under your skin",
+      "audio": "audio/bruise-start.wav"
+    },
+    {
+      "id": "bruise-bump",
+      "scene": "bruise",
+      "text": "Bump! The skin is still closed, but a tiny blood vessel underneath leaks. A little blood collects under the skin. That makes the dark mark you can see, called a bruise. Tap the sun to let some time pass.",
+      "display": "Blood under the skin makes a bruise",
+      "audio": "audio/bruise-bump.wav"
+    },
+    {
+      "id": "bruise-fade",
+      "scene": "bruise",
+      "text": "Look at the color now! The tiny leak has stopped, and your body is cleaning up the blood that leaked out. A bruise can look yellow or brown as it fades. Tap the sun again to see what happens.",
+      "display": "The bruise changes color as it fades",
+      "audio": "audio/bruise-fade.wav"
+    },
+    {
+      "id": "bruise-clear",
+      "scene": "bruise",
+      "text": "The mark faded away! Your body broke down and cleared away the blood under the skin. This was a pretend time jump. A real bruise takes time to fade, and some take longer than others.",
+      "display": "Your body clears the bruise away",
+      "audio": "audio/bruise-clear.wav"
+    }
+  ]
+}

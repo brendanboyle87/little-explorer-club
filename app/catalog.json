@@ -304,6 +304,20 @@
       "entry": "experiences/power-line-transformer/index.js",
       "content": "experiences/power-line-transformer/content.json",
       "cover": "experiences/power-line-transformer/card.svg"
+    },
+    {
+      "id": "bruise",
+      "title": "A bruise up close",
+      "question": "What is a bruise?",
+      "category": "my-body",
+      "art": "experiences/bruise/card.svg",
+      "color": "lavender",
+      "published": "2026-12-09",
+      "archived": false,
+      "kind": "module",
+      "entry": "experiences/bruise/index.js",
+      "content": "experiences/bruise/content.json",
+      "cover": "experiences/bruise/card.svg"
     }
   ]
 }

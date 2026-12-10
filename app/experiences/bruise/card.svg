@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340">
+  <defs>
+    <radialGradient id="bruise">
+      <stop offset=".4" stop-color="#67477a"/>
+      <stop offset="1" stop-color="#67477a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="340" fill="#ede2f2"/>
+  <path d="M0 273q93-31 200-5 104 23 200-20v92H0Z" fill="#d9e9dd"/>
+  <ellipse cx="156" cy="295" rx="100" ry="12" fill="#bdd8c7"/>
+  <path d="M73 47l73 16q28 32 72 50 45 18 26 68l-67 103-49-17 45-98Q102 156 63 126Z" fill="#bf7e64" stroke="#945e51" stroke-width="3"/>
+  <path d="M57 41h105l17 55-95 35-28-40Z" fill="#a4a1cf" stroke="#7676aa" stroke-width="3"/>
+  <path d="m80 120 94-35" stroke="#d1c8ec" stroke-width="3"/>
+  <path d="m134 252 51 14-19 32-45-16Z" fill="#f5e4bd" stroke="#a48869" stroke-width="3"/>
+  <path d="M123 274q24 13 43 15l29 8q13 4 13 19h-89q-13-11 4-42Z" fill="#438f84" stroke="#346b65" stroke-width="3"/>
+  <path d="M119 315h89l-3 8h-83Z" fill="#fff5df" stroke="#66877f" stroke-width="3"/>
+  <ellipse cx="217" cy="149" rx="39" ry="26" fill="url(#bruise)" transform="rotate(-27 217 149)"/>
+  <path d="m260 201 50 59" stroke="#397e73" stroke-width="24" stroke-linecap="round"/>
+  <path d="m261 201 50 59" stroke="#78ba9f" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="219" cy="150" r="65" fill="#e3eced" fill-opacity=".2" stroke="#397e73" stroke-width="10"/>
+  <path d="M171 138a50 50 0 0 1 44-38" fill="none" stroke="#fbf5f3" stroke-width="6" stroke-linecap="round"/>
+  <path d="m310 89 5 12 13 5-13 4-5 13-5-13-12-4 12-5Zm22 68 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#edc972"/>
+</svg>
